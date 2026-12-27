@@ -1,0 +1,97 @@
+[
+ {
+  "entries": [
+   "git"
+  ],
+  "expected": "N",
+  "got": "N",
+  "pass": true
+ },
+ {
+  "entries": [
+   "no-such-pkg-xyz"
+  ],
+  "expected": "F",
+  "got": "F",
+  "pass": true
+ },
+ {
+  "entries": [
+   "git: for VCS support"
+  ],
+  "expected": "N",
+  "got": "N",
+  "pass": true
+ },
+ {
+  "entries": [
+   "gone-pkg: for feature X"
+  ],
+  "expected": "F",
+  "got": "F",
+  "pass": true
+ },
+ {
+  "entries": [
+   "python>=3.10"
+  ],
+  "expected": "N",
+  "got": "N",
+  "pass": true
+ },
+ {
+  "entries": [
+   "python>=3.10: interpreter"
+  ],
+  "expected": "N",
+  "got": "N",
+  "pass": true
+ },
+ {
+  "entries": [
+   "java-runtime"
+  ],
+  "expected": "N",
+  "got": "N",
+  "pass": true
+ },
+ {
+  "entries": [
+   "smtp-forwarder"
+  ],
+  "expected": "N",
+  "got": "N",
+  "pass": true
+ },
+ {
+  "entries": [
+   "Bad Name!"
+  ],
+  "expected": "NOT_DECLARANT",
+  "got": "NOT_DECLARANT",
+  "pass": true
+ },
+ {
+  "entries": [
+   "git",
+   "Bad Name!"
+  ],
+  "expected": "N",
+  "got": "N",
+  "pass": true
+ },
+ {
+  "entries": [
+   "selfpkg"
+  ],
+  "expected": "N",
+  "got": "N",
+  "pass": true
+ },
+ {
+  "entries": [],
+  "expected": "NOT_DECLARANT",
+  "got": "NOT_DECLARANT",
+  "pass": true
+ }
+]

@@ -1,0 +1,65 @@
+{
+ "study": "P146 orphaned AUR optdepends resolving nowhere (pilot)",
+ "protocol_sha256": "0e2e7aa7791b2ba9fe8365b57b4f3199e14dca3faf9f1896d2b0cebbf31ae80a",
+ "sources": {
+  "aur-meta.json.gz": {
+   "sha256": "424a305035023f230c486b02e077d4b909adf65aa7f1e3484a159ad9d28bd7c4",
+   "bytes": 15678603,
+   "url": "https://aur.archlinux.org/packages-meta-ext-v1.json.gz"
+  },
+  "core.db": {
+   "sha256": "0afbb43cfc04b4d676e626015756d2f7af6dc87c418e4f00c5d622859e9396c2",
+   "bytes": 131635,
+   "url": "https://geo.mirror.pkgbuild.com/core/os/x86_64/core.db"
+  },
+  "extra.db": {
+   "sha256": "a24b44097c1a33ba489af1baf26b1558426cf0107edcb5832fb70df85b6ca0ad",
+   "bytes": 9188987,
+   "url": "https://geo.mirror.pkgbuild.com/extra/os/x86_64/extra.db"
+  },
+  "multilib.db": {
+   "sha256": "b3084b83f29a348824fb7d66eae7be1283485bef7710042b9b4109a836fd0567",
+   "bytes": 86436,
+   "url": "https://geo.mirror.pkgbuild.com/multilib/os/x86_64/multilib.db"
+  }
+ },
+ "fetch_status": {
+  "aur-meta.json.gz": "cached",
+  "core.db": "cached",
+  "extra.db": "cached",
+  "multilib.db": "cached"
+ },
+ "frame_aur_records": 131842,
+ "inventory_sizes": {
+  "aur_names": 131842,
+  "aur_provides": 49804,
+  "official_names": 15846,
+  "official_provides": 7440
+ },
+ "excluded_prior_names": 384,
+ "declarants": 1885,
+ "additional_pool": 1849,
+ "unsupported_entries_in_orphan_records": 5,
+ "pilot_counts": {
+  "F": 3,
+  "N": 33,
+  "U": 0
+ },
+ "conclusive": 36,
+ "bounds": [
+  "3/36",
+  "3/36"
+ ],
+ "supported_optdepends_in_pilot": 96,
+ "unresolved_optdepends_in_pilot": 3,
+ "controls": "12/12",
+ "replay": "6/6",
+ "gates": {
+  "F>=3": true,
+  "conclusive>=33": true,
+  "additional>=240": true,
+  "controls_all_pass": true,
+  "replay_exact": true
+ },
+ "GO": true
+}

@@ -1,0 +1,46 @@
+[
+ {
+  "rank": 37,
+  "name": "compiz-alone-utils-git",
+  "class": "N",
+  "unresolved": [],
+  "exact": true
+ },
+ {
+  "rank": 38,
+  "name": "ocrfeeder-git",
+  "class": "F",
+  "unresolved": [
+   "gocr"
+  ],
+  "exact": true
+ },
+ {
+  "rank": 39,
+  "name": "mastodonpp-git",
+  "class": "N",
+  "unresolved": [],
+  "exact": true
+ },
+ {
+  "rank": 40,
+  "name": "libviface-git",
+  "class": "N",
+  "unresolved": [],
+  "exact": true
+ },
+ {
+  "rank": 41,
+  "name": "python-pproxy",
+  "class": "N",
+  "unresolved": [],
+  "exact": true
+ },
+ {
+  "rank": 42,
+  "name": "pug-git",
+  "class": "N",
+  "unresolved": [],
+  "exact": true
+ }
+]

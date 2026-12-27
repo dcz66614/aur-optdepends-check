@@ -1,0 +1,42 @@
+{
+ "study": "P146 main (ranks 37-276, pilot not pooled)",
+ "main_protocol_sha256": "cd8bd68c0fd6f713334a83eb0627441bfdc9baa6c1ba5c7700596306ae5c5a64",
+ "counts": {
+  "F": 22,
+  "N": 218,
+  "U": 0
+ },
+ "conclusive": 240,
+ "rate_F": "22/240",
+ "wilson95": [
+  0.0613,
+  0.1349
+ ],
+ "bounds": [
+  "22/240",
+  "22/240"
+ ],
+ "supported_optdepends": 608,
+ "unresolved_optdepends": 25,
+ "controls": "12/12",
+ "replay": "6/6",
+ "audit": {
+  "f_units_checked": 22,
+  "agree": 22
+ },
+ "gates": {
+  "eligible_240": true,
+  "conclusive>=228": true,
+  "F>=12": true,
+  "controls_12/12": true,
+  "replay_exact": true,
+  "audit_agree_all_F": true,
+  "http_429_zero": true
+ },
+ "PASS": true,
+ "pilot_separate": {
+  "F": 3,
+  "N": 33,
+  "U": 0
+ }
+}

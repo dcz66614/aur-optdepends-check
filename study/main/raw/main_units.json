@@ -1,0 +1,6577 @@
+[
+ {
+  "rank": 37,
+  "name": "compiz-alone-utils-git",
+  "version": "r3.8ac2684-2",
+  "last_modified": 1657220546,
+  "class": "N",
+  "supported": [
+   {
+    "entry": "python2-pyxdg",
+    "name": "python2-pyxdg",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [],
+  "unsupported_count": 0,
+  "selection_sha256": "05bd590e0f8ac440b56af87c339d91275a827c948ccbd1ab361da26cc22e2812"
+ },
+ {
+  "rank": 38,
+  "name": "ocrfeeder-git",
+  "version": "0.8.3+25+g96ed126-1",
+  "last_modified": 1612756564,
+  "class": "F",
+  "supported": [
+   {
+    "entry": "tesseract",
+    "name": "tesseract",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "ocrad",
+    "name": "ocrad",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "gocr",
+    "name": "gocr",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "cuneiform",
+    "name": "cuneiform",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [
+   "gocr"
+  ],
+  "unsupported_count": 0,
+  "selection_sha256": "05bf20e761019fdb5d6e9178de9be528b6f2ad540dd5683deb424a6499f2cd22"
+ },
+ {
+  "rank": 39,
+  "name": "mastodonpp-git",
+  "version": "r337.cca3a4a-1",
+  "last_modified": 1607260871,
+  "class": "N",
+  "supported": [
+   {
+    "entry": "doxygen",
+    "name": "doxygen",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "catch2",
+    "name": "catch2",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [],
+  "unsupported_count": 0,
+  "selection_sha256": "05c7ff3aaea404a9fde36c177d53368644a507f1d841dcd394a8a02f3ce034e1"
+ },
+ {
+  "rank": 40,
+  "name": "libviface-git",
+  "version": "1:r75.4f33d05-1",
+  "last_modified": 1678403606,
+  "class": "N",
+  "supported": [
+   {
+    "entry": "libtins",
+    "name": "libtins",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [],
+  "unsupported_count": 0,
+  "selection_sha256": "0601307b65db9fea5508bce70410096bdb544f4dec1f4ce0a0ccb7d0eb6931c4"
+ },
+ {
+  "rank": 41,
+  "name": "python-pproxy",
+  "version": "2.7.8-3",
+  "last_modified": 1680344159,
+  "class": "N",
+  "supported": [
+   {
+    "entry": "python-pycryptodome",
+    "name": "python-pycryptodome",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "python-uvloop",
+    "name": "python-uvloop",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "python-daemon",
+    "name": "python-daemon",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [],
+  "unsupported_count": 0,
+  "selection_sha256": "060670b3512a270f61ad868bb365a0e373246ba79ba18362721bc8c2794c2c29"
+ },
+ {
+  "rank": 42,
+  "name": "pug-git",
+  "version": "v0.4.0.2-1",
+  "last_modified": 1438635591,
+  "class": "N",
+  "supported": [
+   {
+    "entry": "git",
+    "name": "git",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "subversion",
+    "name": "subversion",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "composer",
+    "name": "composer",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [],
+  "unsupported_count": 0,
+  "selection_sha256": "0631b6aeb2ae247daec082565f7cd2022e9f908a72e822054466f759d2d84bf2"
+ },
+ {
+  "rank": 43,
+  "name": "netbeans-javase-nightly",
+  "version": "latest-7",
+  "last_modified": 1471941630,
+  "class": "N",
+  "supported": [
+   {
+    "entry": "lib32-glibc",
+    "name": "lib32-glibc",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [],
+  "unsupported_count": 0,
+  "selection_sha256": "0658d8196e13438de68e7efd87f506c104c2e932af00c03577fa6b417b1d2991"
+ },
+ {
+  "rank": 44,
+  "name": "web-media-controller-mpris-git",
+  "version": "r91.573b8dd-2",
+  "last_modified": 1570210607,
+  "class": "N",
+  "supported": [
+   {
+    "entry": "firefox",
+    "name": "firefox",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "chromium",
+    "name": "chromium",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "google-chrome",
+    "name": "google-chrome",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "opera",
+    "name": "opera",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [],
+  "unsupported_count": 0,
+  "selection_sha256": "065af0a481e0345eaefb1c77466eaff74aa89319e848d58151cf6967dc5ccd5f"
+ },
+ {
+  "rank": 45,
+  "name": "check_postgres",
+  "version": "2.25.0-1",
+  "last_modified": 1589533766,
+  "class": "N",
+  "supported": [
+   {
+    "entry": "postgresql",
+    "name": "postgresql",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [],
+  "unsupported_count": 0,
+  "selection_sha256": "065b6eed8bc32742fe067879a5560e7fd2b8811f232f73e89d6787def187c12f"
+ },
+ {
+  "rank": 46,
+  "name": "pleroma",
+  "version": "2.6.2-1",
+  "last_modified": 1708611413,
+  "class": "N",
+  "supported": [
+   {
+    "entry": "postgresql",
+    "name": "postgresql",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "imagemagick",
+    "name": "imagemagick",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "ffmpeg",
+    "name": "ffmpeg",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "perl-image-exiftool",
+    "name": "perl-image-exiftool",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [],
+  "unsupported_count": 0,
+  "selection_sha256": "066bd2a857e0d79d3568193384db744991a79ae79fe043c3f70ea675f46d6eb5"
+ },
+ {
+  "rank": 47,
+  "name": "strata-fm-git",
+  "version": "0.20.1.r8.g015621c-1",
+  "last_modified": 1790334545,
+  "class": "N",
+  "supported": [
+   {
+    "entry": "gvfs-smb",
+    "name": "gvfs-smb",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "imagemagick",
+    "name": "imagemagick",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "libraw",
+    "name": "libraw",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "dcraw",
+    "name": "dcraw",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [],
+  "unsupported_count": 0,
+  "selection_sha256": "067d92332574ab543864c0332a18f7b51114ed7881ae42a6b7d43273aee3e38a"
+ },
+ {
+  "rank": 48,
+  "name": "cpu-x-git",
+  "version": "5.3.0.r17.g8f886d14-1",
+  "last_modified": 1746956592,
+  "class": "N",
+  "supported": [
+   {
+    "entry": "opengl-driver",
+    "name": "opengl-driver",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "vulkan-driver",
+    "name": "vulkan-driver",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "opencl-driver",
+    "name": "opencl-driver",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [],
+  "unsupported_count": 0,
+  "selection_sha256": "06e62013a222af851c14dc3f28843fa05b7a720c1ba545477f6d1feb802b4c8c"
+ },
+ {
+  "rank": 49,
+  "name": "scratchbox2",
+  "version": "2.3.90+git58-1",
+  "last_modified": 1669200557,
+  "class": "N",
+  "supported": [
+   {
+    "entry": "qemu-arch-extra",
+    "name": "qemu-arch-extra",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [],
+  "unsupported_count": 0,
+  "selection_sha256": "06f103d76eb0e17eef3fa4dd924329e6a0b989e438ed658405647a3a37bb52d6"
+ },
+ {
+  "rank": 50,
+  "name": "akaitools",
+  "version": "1.4-1",
+  "last_modified": 1594397546,
+  "class": "N",
+  "supported": [
+   {
+    "entry": "sox",
+    "name": "sox",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [],
+  "unsupported_count": 0,
+  "selection_sha256": "07148d235e1711107c9181e97ba4727690745356e2e22bd311c6e522a43bf4b5"
+ },
+ {
+  "rank": 51,
+  "name": "traffictoll-git",
+  "version": "1.5.0.r1.g4569b4c-1",
+  "last_modified": 1631552084,
+  "class": "N",
+  "supported": [
+   {
+    "entry": "speedtest-cli",
+    "name": "speedtest-cli",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "ookla-speedtest-bin",
+    "name": "ookla-speedtest-bin",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [],
+  "unsupported_count": 0,
+  "selection_sha256": "071659b924c2c1c7066e1dbf3413d15ae6ec3f0e69894ca56103b744e62eedee"
+ },
+ {
+  "rank": 52,
+  "name": "schwa",
+  "version": "0.1.1-2",
+  "last_modified": 1672516979,
+  "class": "N",
+  "supported": [
+   {
+    "entry": "xdg-user-dirs",
+    "name": "xdg-user-dirs",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "xdg-utils",
+    "name": "xdg-utils",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [],
+  "unsupported_count": 0,
+  "selection_sha256": "07375b8636e3994f32b4b7e87e6511cf98031b71dc9656aeb95fbbca0700aa39"
+ },
+ {
+  "rank": 53,
+  "name": "python-banana-hep",
+  "version": "0.6.5-1",
+  "last_modified": 1649317290,
+  "class": "N",
+  "supported": [
+   {
+    "entry": "lhapdf",
+    "name": "lhapdf",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "python-eko",
+    "name": "python-eko",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [],
+  "unsupported_count": 0,
+  "selection_sha256": "073e7c73cf9f20bf4af16eb22228f3e722cb379b0e341c7f07073517cb659bd0"
+ },
+ {
+  "rank": 54,
+  "name": "uim-git",
+  "version": "1:1.8.8.r50.gd1ac9d93-1",
+  "last_modified": 1641909644,
+  "class": "N",
+  "supported": [
+   {
+    "entry": "qt5-x11extras",
+    "name": "qt5-x11extras",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "gtk2",
+    "name": "gtk2",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "gtk3",
+    "name": "gtk3",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "emacs",
+    "name": "emacs",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "m17n-lib",
+    "name": "m17n-lib",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "anthy",
+    "name": "anthy",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [],
+  "unsupported_count": 0,
+  "selection_sha256": "07425b030c5d3cb25941c740f655354cac45fcafd16762cd18c133a0a5aeba6d"
+ },
+ {
+  "rank": 55,
+  "name": "android-x86-64-lv2",
+  "version": "1.18.10-2",
+  "last_modified": 1721488361,
+  "class": "N",
+  "supported": [
+   {
+    "entry": "android-x86-64-sord",
+    "name": "android-x86-64-sord",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [],
+  "unsupported_count": 0,
+  "selection_sha256": "078dba2feca75ec53c04a0e7c287c2d25792539cdf51687dafa52c9104ea6146"
+ },
+ {
+  "rank": 56,
+  "name": "python-img2unicode",
+  "version": "0.1a11-1",
+  "last_modified": 1724932664,
+  "class": "N",
+  "supported": [
+   {
+    "entry": "python-n2",
+    "name": "python-n2",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "python-urwid",
+    "name": "python-urwid",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [],
+  "unsupported_count": 0,
+  "selection_sha256": "079deb764cfb7a45d733faf0b6a9b958c4e1664bbd84c32b8ed9ce048b88f2f2"
+ },
+ {
+  "rank": 57,
+  "name": "kpeople5",
+  "version": "5.116.0-1",
+  "last_modified": 1726663211,
+  "class": "N",
+  "supported": [
+   {
+    "entry": "qt5-declarative",
+    "name": "qt5-declarative",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [],
+  "unsupported_count": 0,
+  "selection_sha256": "080c0bf51b235c3920bb3e47dfeacc2b453a6086caccdfd7c81a3b98d784bfb4"
+ },
+ {
+  "rank": 58,
+  "name": "cchat-gtk-git",
+  "version": "r123.776b58b-1",
+  "last_modified": 1609982733,
+  "class": "N",
+  "supported": [
+   {
+    "entry": "discordlogin-git",
+    "name": "discordlogin-git",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [],
+  "unsupported_count": 0,
+  "selection_sha256": "08168c48433af86f7bdd59b3bc9ef58ad088c7b32f2f620ea23e6734d7ebe7dc"
+ },
+ {
+  "rank": 59,
+  "name": "cargo-web",
+  "version": "0.6.26-3",
+  "last_modified": 1581144051,
+  "class": "N",
+  "supported": [
+   {
+    "entry": "chromium",
+    "name": "chromium",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [],
+  "unsupported_count": 0,
+  "selection_sha256": "081826d180a7de3fed8760a4b20186dae34949f859ff378a096f5dfc10ad7507"
+ },
+ {
+  "rank": 60,
+  "name": "dublin-traceroute",
+  "version": "0.4.2-1",
+  "last_modified": 1550655464,
+  "class": "F",
+  "supported": [
+   {
+    "entry": "python2-pygraphviz",
+    "name": "python2-pygraphviz",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [
+   "python2-pygraphviz"
+  ],
+  "unsupported_count": 0,
+  "selection_sha256": "08389e0f4dbc4e7cb691c68443a192bf5a4fa8008b0312b2d83d826414ee6833"
+ },
+ {
+  "rank": 61,
+  "name": "android-google-apis-x86-64-22",
+  "version": "22_r02-1",
+  "last_modified": 1450388834,
+  "class": "N",
+  "supported": [
+   {
+    "entry": "qemu",
+    "name": "qemu",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "libvirt",
+    "name": "libvirt",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [],
+  "unsupported_count": 0,
+  "selection_sha256": "083953616dfd664f5f9dc21c1036445ef18e53c02828bf4aea40aa0686287ca8"
+ },
+ {
+  "rank": 62,
+  "name": "revit",
+  "version": "20070804-3",
+  "last_modified": 1449682469,
+  "class": "N",
+  "supported": [
+   {
+    "entry": "libewf",
+    "name": "libewf",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [],
+  "unsupported_count": 0,
+  "selection_sha256": "0844e84287bde4febab7a63e19c19c560a4b285599f3c7d5ad94e1a4a3d5b34d"
+ },
+ {
+  "rank": 63,
+  "name": "intel-ai-playground",
+  "version": "v3.1.2-5",
+  "last_modified": 1785385735,
+  "class": "F",
+  "supported": [
+   {
+    "entry": "python-venv",
+    "name": "python-venv",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "tbb",
+    "name": "tbb",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "hwloc",
+    "name": "hwloc",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "libgomp",
+    "name": "libgomp",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "numactl",
+    "name": "numactl",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "ocl-icd",
+    "name": "ocl-icd",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "fuse2",
+    "name": "fuse2",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [
+   "python-venv"
+  ],
+  "unsupported_count": 0,
+  "selection_sha256": "08a1128a70f140b66cced587855622d00041a71e8c80c843a5c2045f8c16434e"
+ },
+ {
+  "rank": 64,
+  "name": "journalbeat-oss",
+  "version": "7.12.1-2",
+  "last_modified": 1648140148,
+  "class": "N",
+  "supported": [
+   {
+    "entry": "opensearch",
+    "name": "opensearch",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [],
+  "unsupported_count": 0,
+  "selection_sha256": "08adc6872fb9c379c01a7fb346b2fb984efc093b452cff8feb632e3891400287"
+ },
+ {
+  "rank": 65,
+  "name": "windows10-gtk-theme-git",
+  "version": "3.2.r2.g06dd5b8-1",
+  "last_modified": 1603472390,
+  "class": "F",
+  "supported": [
+   {
+    "entry": "gnome-themes-standard",
+    "name": "gnome-themes-standard",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "windows10-icon-theme-git",
+    "name": "windows10-icon-theme-git",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "windows10-tint2rc",
+    "name": "windows10-tint2rc",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [
+   "gnome-themes-standard"
+  ],
+  "unsupported_count": 0,
+  "selection_sha256": "08d4f84ad1fca4809ed1f5761e58a90a172ee18a5b9bff6f1b3f7eb68150f33b"
+ },
+ {
+  "rank": 66,
+  "name": "nordvpn-s6",
+  "version": "20201020-1",
+  "last_modified": 1603173689,
+  "class": "N",
+  "supported": [
+   {
+    "entry": "wireguard-tools",
+    "name": "wireguard-tools",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [],
+  "unsupported_count": 0,
+  "selection_sha256": "08d6fb681db66cac951340c615089562276b04fcbc332a338661b215a9d0b6f5"
+ },
+ {
+  "rank": 67,
+  "name": "strikesuitzero-hib",
+  "version": "1389211698-3",
+  "last_modified": 1435945090,
+  "class": "N",
+  "supported": [
+   {
+    "entry": "libpulse",
+    "name": "libpulse",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "lib32-libpulse",
+    "name": "lib32-libpulse",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [],
+  "unsupported_count": 0,
+  "selection_sha256": "08e4cc9b95c56e32c24310e5e47476fb2d94b8605d181fca4b31c358469b67c2"
+ },
+ {
+  "rank": 68,
+  "name": "vim-mkdx",
+  "version": "1.10.0-1",
+  "last_modified": 1619554200,
+  "class": "N",
+  "supported": [
+   {
+    "entry": "vim-repeat",
+    "name": "vim-repeat",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [],
+  "unsupported_count": 0,
+  "selection_sha256": "0967d6d7fe301d34c6d4c884e4703caf80cf145c41ef427b629eb9fb42067b87"
+ },
+ {
+  "rank": 69,
+  "name": "gnokii",
+  "version": "0.6.31-21",
+  "last_modified": 1786453961,
+  "class": "N",
+  "supported": [
+   {
+    "entry": "dialog",
+    "name": "dialog",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "gtk2",
+    "name": "gtk2",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "mariadb-libs",
+    "name": "mariadb-libs",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "postgresql-libs",
+    "name": "postgresql-libs",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [],
+  "unsupported_count": 0,
+  "selection_sha256": "0985db2d1f6fe9ce3bb27e5ea4e3b7cf709ebdb7513a85b322bfac440aec0752"
+ },
+ {
+  "rank": 70,
+  "name": "bolt-launcher-bin",
+  "version": "0.20.6-1",
+  "last_modified": 1764285844,
+  "class": "N",
+  "supported": [
+   {
+    "entry": "jre17-openjdk",
+    "name": "jre17-openjdk",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "gtk2",
+    "name": "gtk2",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "openssl-1.1",
+    "name": "openssl-1.1",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "umu-launcher",
+    "name": "umu-launcher",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [],
+  "unsupported_count": 0,
+  "selection_sha256": "09af2b48330dabe07f21fb21ee3fbb9870796c8bcf1ad7de65ea917dc5acbf61"
+ },
+ {
+  "rank": 71,
+  "name": "lib32-hidapi",
+  "version": "0.14.0-1",
+  "last_modified": 1744550885,
+  "class": "N",
+  "supported": [
+   {
+    "entry": "lib32-libusb>=1.0.9",
+    "name": "lib32-libusb",
+    "operator": ">=",
+    "version": "1.0.9"
+   }
+  ],
+  "unresolved": [],
+  "unsupported_count": 0,
+  "selection_sha256": "09f918c5ff5f4296b018f586f9e50e42cadb500a7145418bb4d68cff25b5aa36"
+ },
+ {
+  "rank": 72,
+  "name": "ccstheia",
+  "version": "1.4.1.00001-2",
+  "last_modified": 1725613873,
+  "class": "N",
+  "supported": [
+   {
+    "entry": "ttf-dejavu",
+    "name": "ttf-dejavu",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [],
+  "unsupported_count": 0,
+  "selection_sha256": "0a1cf8ab0915aed88dc6427016eec8287885fbb83050281a6f99d520dc1c8d24"
+ },
+ {
+  "rank": 73,
+  "name": "bertini2-git",
+  "version": "2.0alpha8.r111.735bd7f-1",
+  "last_modified": 1734889292,
+  "class": "N",
+  "supported": [
+   {
+    "entry": "python-pybertini",
+    "name": "python-pybertini",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [],
+  "unsupported_count": 0,
+  "selection_sha256": "0a5f690925e7db8910150a2b23642c19b57040dae06ba17a393b687b6c9a3263"
+ },
+ {
+  "rank": 74,
+  "name": "noos-win-installer",
+  "version": "0.1.3-1",
+  "last_modified": 1792455656,
+  "class": "N",
+  "supported": [
+   {
+    "entry": "7zip",
+    "name": "7zip",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [],
+  "unsupported_count": 0,
+  "selection_sha256": "0acd8ccbb57cee45dee72b6432e0515195921783d582832109ffc7e2c3ef692a"
+ },
+ {
+  "rank": 75,
+  "name": "silitune",
+  "version": "r36.3325994-1",
+  "last_modified": 1590555668,
+  "class": "N",
+  "supported": [
+   {
+    "entry": "p7zip",
+    "name": "p7zip",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [],
+  "unsupported_count": 0,
+  "selection_sha256": "0ad64d172cab6975fc467bcd43fcb035e50a452aa8e22e88ad41ec3d2ca340fd"
+ },
+ {
+  "rank": 76,
+  "name": "quictls-openssl",
+  "version": "3.1.5+quic1-0",
+  "last_modified": 1706889748,
+  "class": "N",
+  "supported": [
+   {
+    "entry": "ca-certificates",
+    "name": "ca-certificates",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "perl",
+    "name": "perl",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [],
+  "unsupported_count": 0,
+  "selection_sha256": "0ae195e1790e8c7b157d7491392ae687b8c1b9fb0401291d4971d2250b3f55b9"
+ },
+ {
+  "rank": 77,
+  "name": "backup-manager",
+  "version": "0.7.15-1",
+  "last_modified": 1592243905,
+  "class": "N",
+  "supported": [
+   {
+    "entry": "gnupg",
+    "name": "gnupg",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [],
+  "unsupported_count": 0,
+  "selection_sha256": "0ae56be71fb4263b745b61f148936ef64f40f9ed3de0f40a7504345832f8a587"
+ },
+ {
+  "rank": 78,
+  "name": "curlbomb",
+  "version": "1.4.1-0",
+  "last_modified": 1462475514,
+  "class": "N",
+  "supported": [
+   {
+    "entry": "openssh",
+    "name": "openssh",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "openssl",
+    "name": "openssl",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "gnupg",
+    "name": "gnupg",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "python-notify2",
+    "name": "python-notify2",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [],
+  "unsupported_count": 0,
+  "selection_sha256": "0af5cfc88e10fe5a2e327abe9014cda8d2c0642c896c5fd69243083a0a427e2a"
+ },
+ {
+  "rank": 79,
+  "name": "gossip-unstable-git",
+  "version": "0.11.0.unstable.r3151.20240422.084b21b3-1",
+  "last_modified": 1713778178,
+  "class": "N",
+  "supported": [
+   {
+    "entry": "xdg-utils",
+    "name": "xdg-utils",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [],
+  "unsupported_count": 0,
+  "selection_sha256": "0bd4ee2c8f79cc39ebe98ac4d8d23c29dbed1b305f89076c40992a041c264c5e"
+ },
+ {
+  "rank": 80,
+  "name": "gpgpwd-git",
+  "version": "0.7.2.r8.ga6fa6a1-2",
+  "last_modified": 1622917538,
+  "class": "N",
+  "supported": [
+   {
+    "entry": "git",
+    "name": "git",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "xclip",
+    "name": "xclip",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "wl-clipboard",
+    "name": "wl-clipboard",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [],
+  "unsupported_count": 0,
+  "selection_sha256": "0be09598373d0a99c56185cc7b4e7c1d84370fa483d1009b9c2600c28d236a3b"
+ },
+ {
+  "rank": 81,
+  "name": "neovim-blue-moon-git",
+  "version": "r19.e4943a7-1",
+  "last_modified": 1632195908,
+  "class": "N",
+  "supported": [
+   {
+    "entry": "neovim-tree-sitter",
+    "name": "neovim-tree-sitter",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "vim-polyglot",
+    "name": "vim-polyglot",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [],
+  "unsupported_count": 0,
+  "selection_sha256": "0c271eb30456fe613a5c12697f5b68a7302f78615198133e9ab19d3d01a7dc2a"
+ },
+ {
+  "rank": 82,
+  "name": "stone-soup-yiuf",
+  "version": "1.5.5b1-2",
+  "last_modified": 1631398469,
+  "class": "N",
+  "supported": [
+   {
+    "entry": "advancecomp",
+    "name": "advancecomp",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "pngcrush",
+    "name": "pngcrush",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [],
+  "unsupported_count": 0,
+  "selection_sha256": "0c6296ad31fe3378c0f17a32c942e3d36624fad5a59b3d28328311c82dd9864f"
+ },
+ {
+  "rank": 83,
+  "name": "yersinia-git",
+  "version": "v0.8.2.r10.gdc2aa7b-1",
+  "last_modified": 1504182819,
+  "class": "N",
+  "supported": [
+   {
+    "entry": "gtk2",
+    "name": "gtk2",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [],
+  "unsupported_count": 0,
+  "selection_sha256": "0c6ff83dc217d1eadd12ca336821649f05909811372176f4675f62c5579c279a"
+ },
+ {
+  "rank": 84,
+  "name": "kde2-kdelibs-git",
+  "version": "2.2.2.r24019.1e989a6f0-1",
+  "last_modified": 1616160578,
+  "class": "N",
+  "supported": [
+   {
+    "entry": "java-runtime",
+    "name": "java-runtime",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [],
+  "unsupported_count": 0,
+  "selection_sha256": "0c8db08527d8cc40a81727b8f263abf9f7ff9427fb653e9cc6fc2ce9e9ac5f6c"
+ },
+ {
+  "rank": 85,
+  "name": "python-openmdao",
+  "version": "3.16.0-1",
+  "last_modified": 1680344068,
+  "class": "F",
+  "supported": [
+   {
+    "entry": "python-matplotlib",
+    "name": "python-matplotlib",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "python-numpydoc",
+    "name": "python-numpydoc",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "python-redbaron",
+    "name": "python-redbaron",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "python-sphinx",
+    "name": "python-sphinx",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "python-tabulate",
+    "name": "python-tabulate",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "ipython",
+    "name": "ipython",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "python-notebook",
+    "name": "python-notebook",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "python-bokeh",
+    "name": "python-bokeh",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "python-colorama",
+    "name": "python-colorama",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [
+   "python-notebook"
+  ],
+  "unsupported_count": 0,
+  "selection_sha256": "0c90ba7fdc98409b5df6d08f96ff5c236d1947692f1d80783181008dcf3ac933"
+ },
+ {
+  "rank": 86,
+  "name": "vim-nightfly-git",
+  "version": "r118.8f96830-1",
+  "last_modified": 1618291998,
+  "class": "N",
+  "supported": [
+   {
+    "entry": "vim-airline-nightfly",
+    "name": "vim-airline-nightfly",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "vim-lightline-nightfly",
+    "name": "vim-lightline-nightfly",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [],
+  "unsupported_count": 0,
+  "selection_sha256": "0ca130c3e0bee393d7e72d3073c6e56f88bdb6f10ecaee4679f564c9bae7c62e"
+ },
+ {
+  "rank": 87,
+  "name": "python-rnapolis",
+  "version": "0.8.2-1",
+  "last_modified": 1744879070,
+  "class": "N",
+  "supported": [
+   {
+    "entry": "highs",
+    "name": "highs",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "pymol",
+    "name": "pymol",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [],
+  "unsupported_count": 0,
+  "selection_sha256": "0cb8b38b8c084c56c9d0c8c72a2b73a2b7360c6491e82f10bfb591e554acfea6"
+ },
+ {
+  "rank": 88,
+  "name": "gepetto-viewer-docs",
+  "version": "5.2.0-1",
+  "last_modified": 1730572876,
+  "class": "N",
+  "supported": [
+   {
+    "entry": "openscenegraph-dae",
+    "name": "openscenegraph-dae",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [],
+  "unsupported_count": 0,
+  "selection_sha256": "0ced37e2a5e8f59fc845ee9d6332eb9c3d155d6e01f6ca9574368cfdc1f8c1d2"
+ },
+ {
+  "rank": 89,
+  "name": "trashd-git",
+  "version": "r58.a82039a-1",
+  "last_modified": 1505645850,
+  "class": "N",
+  "supported": [
+   {
+    "entry": "udisks2",
+    "name": "udisks2",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [],
+  "unsupported_count": 0,
+  "selection_sha256": "0d33c3f5f78b403412da7f1322871efae4e12b586cac1598724c17dcca336421"
+ },
+ {
+  "rank": 90,
+  "name": "android-armv7a-eabi-lv2",
+  "version": "1.18.10-2",
+  "last_modified": 1721488320,
+  "class": "N",
+  "supported": [
+   {
+    "entry": "android-armv7a-eabi-sord",
+    "name": "android-armv7a-eabi-sord",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [],
+  "unsupported_count": 0,
+  "selection_sha256": "0d4f5825f3486f193952b5d916eb37fb766ee297d4ee9241644ed22a1c1ea919"
+ },
+ {
+  "rank": 91,
+  "name": "python-ahkab",
+  "version": "0.18-1",
+  "last_modified": 1449517656,
+  "class": "N",
+  "supported": [
+   {
+    "entry": "python-matplotlib",
+    "name": "python-matplotlib",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [],
+  "unsupported_count": 0,
+  "selection_sha256": "0dfb3dbd56afa1c094926d6ea0d1a8f5a2db8cae760be0638deff3792f81619a"
+ },
+ {
+  "rank": 92,
+  "name": "stardict-slovnyk-en-uk-en",
+  "version": "2.4.2-3",
+  "last_modified": 1682281099,
+  "class": "N",
+  "supported": [
+   {
+    "entry": "stardict",
+    "name": "stardict",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [],
+  "unsupported_count": 0,
+  "selection_sha256": "0e1972049d41d36ed83b91489dddbe4917841f481d0c78c020e5c67f36982027"
+ },
+ {
+  "rank": 93,
+  "name": "bit-babbler",
+  "version": "0.9-2",
+  "last_modified": 1644951038,
+  "class": "N",
+  "supported": [
+   {
+    "entry": "munin",
+    "name": "munin",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [],
+  "unsupported_count": 0,
+  "selection_sha256": "0e3db3ede26b11c5d27cbdae685c02ae7db6094b0edc731c69526651e819bd23"
+ },
+ {
+  "rank": 94,
+  "name": "dyad-bin",
+  "version": "1.1.0-1",
+  "last_modified": 1781199036,
+  "class": "N",
+  "supported": [
+   {
+    "entry": "desktop-file-utils",
+    "name": "desktop-file-utils",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [],
+  "unsupported_count": 0,
+  "selection_sha256": "0e3e0cfd2fbdb15b04c03d6ef2c57f9b848d8114be727eeb7dfb6fe6017a1504"
+ },
+ {
+  "rank": 95,
+  "name": "6.101-submit",
+  "version": "S25_000-1",
+  "last_modified": 1738930880,
+  "class": "N",
+  "supported": [
+   {
+    "entry": "python-black",
+    "name": "python-black",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "python-pylint",
+    "name": "python-pylint",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [],
+  "unsupported_count": 0,
+  "selection_sha256": "0e4be7a925a9275f53c80a20c663a9dceded7b56d6bc51c2ed325fec6fc3bed3"
+ },
+ {
+  "rank": 96,
+  "name": "linux-timemachine-git",
+  "version": "1.3.2.r0.gbc947eb-1",
+  "last_modified": 1734360781,
+  "class": "N",
+  "supported": [
+   {
+    "entry": "openssh",
+    "name": "openssh",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [],
+  "unsupported_count": 0,
+  "selection_sha256": "0e64908567e1e8c8fcb76c23ea45081818e01841644196f18a0e7367b17a9300"
+ },
+ {
+  "rank": 97,
+  "name": "apt-cacher-ng",
+  "version": "3.7.5-1",
+  "last_modified": 1755535554,
+  "class": "N",
+  "supported": [
+   {
+    "entry": "mailcap",
+    "name": "mailcap",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [],
+  "unsupported_count": 0,
+  "selection_sha256": "0e7a45f20dfe9be8c2c8010b07ed7926c9c0c2fab34950385e5293bcff5272e1"
+ },
+ {
+  "rank": 98,
+  "name": "sway-disable-titlebar",
+  "version": "1.9-3",
+  "last_modified": 1721129332,
+  "class": "N",
+  "supported": [
+   {
+    "entry": "foot",
+    "name": "foot",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "i3status",
+    "name": "i3status",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "mako",
+    "name": "mako",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "polkit",
+    "name": "polkit",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "swaybg",
+    "name": "swaybg",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "sway-contrib",
+    "name": "sway-contrib",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "swayidle",
+    "name": "swayidle",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "swaylock",
+    "name": "swaylock",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "waybar",
+    "name": "waybar",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "wmenu",
+    "name": "wmenu",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "xorg-xwayland",
+    "name": "xorg-xwayland",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "xdg-desktop-portal-gtk",
+    "name": "xdg-desktop-portal-gtk",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "xdg-desktop-portal-wlr",
+    "name": "xdg-desktop-portal-wlr",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [],
+  "unsupported_count": 0,
+  "selection_sha256": "0ec100df6d8308ec67a2307837daee06907622699ca98cd9d50f9ddeaafcd711"
+ },
+ {
+  "rank": 99,
+  "name": "metricbeat-oss",
+  "version": "7.12.1-2",
+  "last_modified": 1648140148,
+  "class": "N",
+  "supported": [
+   {
+    "entry": "opensearch",
+    "name": "opensearch",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [],
+  "unsupported_count": 0,
+  "selection_sha256": "0ec826c317f2e09f38687b134418beed65731efdf2c2ed88e0cf73f4ecc50f09"
+ },
+ {
+  "rank": 100,
+  "name": "ft32-elf-gcc",
+  "version": "11.3.0-2",
+  "last_modified": 1651512302,
+  "class": "N",
+  "supported": [
+   {
+    "entry": "ft32-elf-newlib",
+    "name": "ft32-elf-newlib",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [],
+  "unsupported_count": 0,
+  "selection_sha256": "0ecc96a24d507e3a016fabef5598a47381cd0a7323820c8d780dfb8b68dedb7f"
+ },
+ {
+  "rank": 101,
+  "name": "bunsen-utilities-git",
+  "version": "r741.28dd596-3",
+  "last_modified": 1719351238,
+  "class": "N",
+  "supported": [
+   {
+    "entry": "upower",
+    "name": "upower",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "zenity",
+    "name": "zenity",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [],
+  "unsupported_count": 0,
+  "selection_sha256": "0ef76716646b3297442c0f7fae32430336eab3d80c5bfedc3b85a35aeff8de43"
+ },
+ {
+  "rank": 102,
+  "name": "ocaml-dtools-git",
+  "version": "r110.3da13a8-1",
+  "last_modified": 1587207313,
+  "class": "N",
+  "supported": [
+   {
+    "entry": "ocaml-syslog",
+    "name": "ocaml-syslog",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [],
+  "unsupported_count": 0,
+  "selection_sha256": "0f630275857bad9e5fea373d9d35a5c2a54c0c2e881efc97fa907eae1c872120"
+ },
+ {
+  "rank": 103,
+  "name": "pantheon-qq-common",
+  "version": "2-1",
+  "last_modified": 1631315578,
+  "class": "F",
+  "supported": [
+   {
+    "entry": "elementary-blue-icon-theme-git",
+    "name": "elementary-blue-icon-theme-git",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "file-roller-pantheon",
+    "name": "file-roller-pantheon",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "lightdm-gtk-greeter",
+    "name": "lightdm-gtk-greeter",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "numlockx",
+    "name": "numlockx",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "pantheon-dock-instctl-git",
+    "name": "pantheon-dock-instctl-git",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "xscreensaver-dbus-screenlock",
+    "name": "xscreensaver-dbus-screenlock",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "wingpanel-standalone-git",
+    "name": "wingpanel-standalone-git",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [
+   "file-roller-pantheon",
+   "pantheon-dock-instctl-git",
+   "wingpanel-standalone-git"
+  ],
+  "unsupported_count": 0,
+  "selection_sha256": "0f63530429dc437e0c997f7a7d940c2b139cb06bd59bfff9f3d92f4d484a54e7"
+ },
+ {
+  "rank": 104,
+  "name": "python-django-tables2",
+  "version": "2.3.4-3",
+  "last_modified": 1639838837,
+  "class": "N",
+  "supported": [
+   {
+    "entry": "python-tablib",
+    "name": "python-tablib",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [],
+  "unsupported_count": 0,
+  "selection_sha256": "0f6688432c3cf3818c88504f37152cb2f58fbd7df15d1cf5f84d87caeba9df07"
+ },
+ {
+  "rank": 105,
+  "name": "as-git",
+  "version": "r53.1ebb0e3-2",
+  "last_modified": 1547743054,
+  "class": "N",
+  "supported": [
+   {
+    "entry": "doxygen",
+    "name": "doxygen",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "graphviz",
+    "name": "graphviz",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [],
+  "unsupported_count": 0,
+  "selection_sha256": "0f8af1c67cafba61bb648e2b8ada25421dede064770e92c92612d30d2c848e96"
+ },
+ {
+  "rank": 106,
+  "name": "webots-nightly",
+  "version": "2023a_2022_11_21-1",
+  "last_modified": 1669105674,
+  "class": "N",
+  "supported": [
+   {
+    "entry": "alsa-lib",
+    "name": "alsa-lib",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "cairo",
+    "name": "cairo",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "dbus",
+    "name": "dbus",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "desktop-file-utils",
+    "name": "desktop-file-utils",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "expat",
+    "name": "expat",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "fontconfig",
+    "name": "fontconfig",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "gdk-pixbuf2",
+    "name": "gdk-pixbuf2",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "hicolor-icon-theme",
+    "name": "hicolor-icon-theme",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "jre-openjdk-headless",
+    "name": "jre-openjdk-headless",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "libcups",
+    "name": "libcups",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "libglvnd",
+    "name": "libglvnd",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "libjpeg-turbo",
+    "name": "libjpeg-turbo",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "libpulse",
+    "name": "libpulse",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "libxaw",
+    "name": "libxaw",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "libxcb",
+    "name": "libxcb",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "libxcomposite",
+    "name": "libxcomposite",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "libxcursor",
+    "name": "libxcursor",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "libxdamage",
+    "name": "libxdamage",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "libxext",
+    "name": "libxext",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "libxfixes",
+    "name": "libxfixes",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "libxi",
+    "name": "libxi",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "libxkbcommon",
+    "name": "libxkbcommon",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "libxkbcommon-x11",
+    "name": "libxkbcommon-x11",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "libxrandr",
+    "name": "libxrandr",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "libxrender",
+    "name": "libxrender",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "libxtst",
+    "name": "libxtst",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "nspr",
+    "name": "nspr",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "nss",
+    "name": "nss",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "openal",
+    "name": "openal",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "openssl",
+    "name": "openssl",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "pango",
+    "name": "pango",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "qt5-base",
+    "name": "qt5-base",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "qt5-declarative",
+    "name": "qt5-declarative",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "qt5-location",
+    "name": "qt5-location",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "qt5-multimedia",
+    "name": "qt5-multimedia",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "qt5-webchannel",
+    "name": "qt5-webchannel",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "qt5-webengine",
+    "name": "qt5-webengine",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "qt5-websockets",
+    "name": "qt5-websockets",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "xorg-server",
+    "name": "xorg-server",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "zlib",
+    "name": "zlib",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [],
+  "unsupported_count": 0,
+  "selection_sha256": "0fbcbcd42914c6bed085cdbbcdbeb3338c73a5da9c10a97da1adb87297fe5015"
+ },
+ {
+  "rank": 107,
+  "name": "python-trackpy",
+  "version": "0.7-1",
+  "last_modified": 1760461489,
+  "class": "N",
+  "supported": [
+   {
+    "entry": "python-pims",
+    "name": "python-pims",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "python-pytables",
+    "name": "python-pytables",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "python-numba",
+    "name": "python-numba",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "python-pillow",
+    "name": "python-pillow",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [],
+  "unsupported_count": 0,
+  "selection_sha256": "0fc2999edb281a08711c8d8641fd9a44e1bdcf089714a3dfc16acef212a429f8"
+ },
+ {
+  "rank": 108,
+  "name": "yaru-colors-gtk-theme-git",
+  "version": "21.10.3ubuntu5.r1.gcb79ae7c-4",
+  "last_modified": 1706127171,
+  "class": "N",
+  "supported": [
+   {
+    "entry": "gdk-pixbuf2",
+    "name": "gdk-pixbuf2",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "gtk-engine-murrine",
+    "name": "gtk-engine-murrine",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [],
+  "unsupported_count": 0,
+  "selection_sha256": "0fc9a8c92a206bf60283ca99fd8463a130a3c2846d829c46569e801f833a0605"
+ },
+ {
+  "rank": 109,
+  "name": "linkchecker-git",
+  "version": "v10.6.0.r38.gc9b07de2-1",
+  "last_modified": 1761873694,
+  "class": "N",
+  "supported": [
+   {
+    "entry": "python-argcomplete",
+    "name": "python-argcomplete",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [],
+  "unsupported_count": 0,
+  "selection_sha256": "0fcc2e353c21e052be175e4fbcf2e1a8747f65bc3ed822a6cd0b36d75479c97a"
+ },
+ {
+  "rank": 110,
+  "name": "mingw-w64-graphicsmagick",
+  "version": "1.3.33-1",
+  "last_modified": 1575521331,
+  "class": "N",
+  "supported": [
+   {
+    "entry": "mingw-w64-jasper",
+    "name": "mingw-w64-jasper",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "mingw-w64-libpng",
+    "name": "mingw-w64-libpng",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "mingw-w64-libxml2",
+    "name": "mingw-w64-libxml2",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "mingw-w64-libtiff",
+    "name": "mingw-w64-libtiff",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [],
+  "unsupported_count": 0,
+  "selection_sha256": "0fd57cc430041f11fde3acfdfef0a18107c6f91890e1914450b256d54ddc0591"
+ },
+ {
+  "rank": 111,
+  "name": "rime-putonghua",
+  "version": "0.0.0.20200916-1",
+  "last_modified": 1600272798,
+  "class": "N",
+  "supported": [
+   {
+    "entry": "rime-lua-cloud",
+    "name": "rime-lua-cloud",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [],
+  "unsupported_count": 0,
+  "selection_sha256": "0fdf92bbcf5ca0deea516a47403a6c093872ab21dd7295242adabc7560dd5837"
+ },
+ {
+  "rank": 112,
+  "name": "gtk3-demos-git",
+  "version": "3.24.41.r22.gc4dd8d0125-1",
+  "last_modified": 1710291211,
+  "class": "F",
+  "supported": [
+   {
+    "entry": "gnome-icon-theme",
+    "name": "gnome-icon-theme",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "gnome-themes-standard",
+    "name": "gnome-themes-standard",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [
+   "gnome-themes-standard"
+  ],
+  "unsupported_count": 0,
+  "selection_sha256": "0feb329175dc40ad6d6905df388958def55bee44781834f4390746c1e7f6d3a3"
+ },
+ {
+  "rank": 113,
+  "name": "abchr",
+  "version": "0.5b-3",
+  "last_modified": 1585566143,
+  "class": "N",
+  "supported": [
+   {
+    "entry": "faad2",
+    "name": "faad2",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "flac",
+    "name": "flac",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "lame",
+    "name": "lame",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "mac",
+    "name": "mac",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "musepack-tools",
+    "name": "musepack-tools",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "opus-tools",
+    "name": "opus-tools",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "vorbis-tools",
+    "name": "vorbis-tools",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "wavpack",
+    "name": "wavpack",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [],
+  "unsupported_count": 0,
+  "selection_sha256": "0feb7760411d21105b7203868dfb9eac1ec6090bcc0184562ef95297e436a7f2"
+ },
+ {
+  "rank": 114,
+  "name": "brother-dcpj785dw",
+  "version": "1.0.0_0-1",
+  "last_modified": 1508653588,
+  "class": "N",
+  "supported": [
+   {
+    "entry": "sane",
+    "name": "sane",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "brscan4",
+    "name": "brscan4",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "brscan-skey",
+    "name": "brscan-skey",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [],
+  "unsupported_count": 0,
+  "selection_sha256": "0ffde5223b711130700566e01f5dbd7af502124f284802678e3962d7bb1fc899"
+ },
+ {
+  "rank": 115,
+  "name": "dafs-git",
+  "version": "r108.e9cc15c-1",
+  "last_modified": 1711029470,
+  "class": "N",
+  "supported": [
+   {
+    "entry": "glpk",
+    "name": "glpk",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [],
+  "unsupported_count": 0,
+  "selection_sha256": "10020deeb662fb661e1476d7e2dcf9be34a8e15e05334906661624a55a9eee1b"
+ },
+ {
+  "rank": 116,
+  "name": "lib32-clang-minimal-git",
+  "version": "21.0.0_r537044.5fa64d65e928-1",
+  "last_modified": 1746880255,
+  "class": "F",
+  "supported": [
+   {
+    "entry": "openmp",
+    "name": "openmp",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "python",
+    "name": "python",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "llvm-minimal-git",
+    "name": "llvm-minimal-git",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "clang-miminal-git",
+    "name": "clang-miminal-git",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [
+   "clang-miminal-git"
+  ],
+  "unsupported_count": 0,
+  "selection_sha256": "10051f3323a937327d47357323b38375bec582cfc56b6145dffe1063d9bc21fc"
+ },
+ {
+  "rank": 117,
+  "name": "passmenu2",
+  "version": "1-1",
+  "last_modified": 1599346491,
+  "class": "N",
+  "supported": [
+   {
+    "entry": "xdotool",
+    "name": "xdotool",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [],
+  "unsupported_count": 0,
+  "selection_sha256": "103311740387dac2458ca45957b0f5a806ea236d2b18b3781483e79e92e750f2"
+ },
+ {
+  "rank": 118,
+  "name": "nncp",
+  "version": "8.13.0-4",
+  "last_modified": 1796979448,
+  "class": "N",
+  "supported": [
+   {
+    "entry": "pinfo",
+    "name": "pinfo",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "python-hjson",
+    "name": "python-hjson",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "texinfo",
+    "name": "texinfo",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [],
+  "unsupported_count": 0,
+  "selection_sha256": "1041223f5fdfb037822599f74c12cbefd0313bc68459b49f4c0f2ed201d03001"
+ },
+ {
+  "rank": 119,
+  "name": "winetricks-zh",
+  "version": "20240105.1-1",
+  "last_modified": 1716926576,
+  "class": "N",
+  "supported": [
+   {
+    "entry": "zenity",
+    "name": "zenity",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "kdialog",
+    "name": "kdialog",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [],
+  "unsupported_count": 0,
+  "selection_sha256": "10b772c3b670c9b4d4be5326a3857bdbdfab2e79ef1df2699ba2e02f0e8b691d"
+ },
+ {
+  "rank": 120,
+  "name": "c-intro-and-ref",
+  "version": "0.1-1",
+  "last_modified": 1765822185,
+  "class": "N",
+  "supported": [
+   {
+    "entry": "texinfo",
+    "name": "texinfo",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [],
+  "unsupported_count": 0,
+  "selection_sha256": "10ffe15553e3e358999823afc09af713b669478018287dbba4367193d40e507b"
+ },
+ {
+  "rank": 121,
+  "name": "nfs2se",
+  "version": "1.3.0-1",
+  "last_modified": 1647760385,
+  "class": "N",
+  "supported": [
+   {
+    "entry": "lib32-libpulse",
+    "name": "lib32-libpulse",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [],
+  "unsupported_count": 0,
+  "selection_sha256": "11a1da2744abc3d35dbc35ad2f9518e6439b499e0fd9fb1cec1c9f1dbc99c8e8"
+ },
+ {
+  "rank": 122,
+  "name": "pyrit",
+  "version": "0.5.0-5",
+  "last_modified": 1638218139,
+  "class": "N",
+  "supported": [
+   {
+    "entry": "scapy",
+    "name": "scapy",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [],
+  "unsupported_count": 0,
+  "selection_sha256": "11b2d2de199879c64975865177943e6f971e1941c398793ab97af73530dae356"
+ },
+ {
+  "rank": 123,
+  "name": "gamesneeze-git",
+  "version": "r537.f5bac9c-1",
+  "last_modified": 1630668154,
+  "class": "N",
+  "supported": [
+   {
+    "entry": "steam",
+    "name": "steam",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "steam-native-runtime",
+    "name": "steam-native-runtime",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [],
+  "unsupported_count": 0,
+  "selection_sha256": "11e625b432aa718cf077fc1ee1e4daa3b0c37ef14719231eb2a852bb94c9a17d"
+ },
+ {
+  "rank": 124,
+  "name": "plasma6-applets-plasmavantage",
+  "version": "0.29-2",
+  "last_modified": 1754546041,
+  "class": "N",
+  "supported": [
+   {
+    "entry": "lenovolegionlinux-git",
+    "name": "lenovolegionlinux-git",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [],
+  "unsupported_count": 0,
+  "selection_sha256": "1202d44849a19868afb84417de59c65a989ac9ee114b0634fb539d898581e194"
+ },
+ {
+  "rank": 125,
+  "name": "zipkin",
+  "version": "2.23.18-1",
+  "last_modified": 1659087313,
+  "class": "N",
+  "supported": [
+   {
+    "entry": "kafka",
+    "name": "kafka",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "cassandra",
+    "name": "cassandra",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [],
+  "unsupported_count": 0,
+  "selection_sha256": "12bdffe77371941302385bfafe10ac501054f136e554410644de535566264447"
+ },
+ {
+  "rank": 126,
+  "name": "prometheus-xmpp-webhook-bin",
+  "version": "0.2-0",
+  "last_modified": 1544886838,
+  "class": "N",
+  "supported": [
+   {
+    "entry": "grafana",
+    "name": "grafana",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "alertmanager",
+    "name": "alertmanager",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "prometheus",
+    "name": "prometheus",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [],
+  "unsupported_count": 0,
+  "selection_sha256": "12e98617b2990ca90a38475100fd8ac613990fd48d7edec86c4cd37a6b2506a4"
+ },
+ {
+  "rank": 127,
+  "name": "ssh-tools-git",
+  "version": "1.6.r6.gfba194d-1",
+  "last_modified": 1601405582,
+  "class": "N",
+  "supported": [
+   {
+    "entry": "colordiff",
+    "name": "colordiff",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [],
+  "unsupported_count": 0,
+  "selection_sha256": "1315e771f1bbb959aadea42851b6a8855d847f4c4af35a81846d07a5b89a072f"
+ },
+ {
+  "rank": 128,
+  "name": "fbcondecor-systemd",
+  "version": "5.16.10-1",
+  "last_modified": 1647555990,
+  "class": "F",
+  "supported": [
+   {
+    "entry": "linux-fbcondecor",
+    "name": "linux-fbcondecor",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "linux-ck-fbcondecor",
+    "name": "linux-ck-fbcondecor",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [
+   "linux-fbcondecor",
+   "linux-ck-fbcondecor"
+  ],
+  "unsupported_count": 0,
+  "selection_sha256": "131adba97f8173cc11565e63ff703755850203690430fa1a456be4e5c71b6560"
+ },
+ {
+  "rank": 129,
+  "name": "bwp",
+  "version": "2022.05.26.1-1",
+  "last_modified": 1654127503,
+  "class": "N",
+  "supported": [
+   {
+    "entry": "xorg-xrandr",
+    "name": "xorg-xrandr",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "i3lock",
+    "name": "i3lock",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "imagemagick",
+    "name": "imagemagick",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "parallel",
+    "name": "parallel",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "feh",
+    "name": "feh",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "pngquant",
+    "name": "pngquant",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [],
+  "unsupported_count": 0,
+  "selection_sha256": "136553a2d25b2f40c1b150b3b789ced3408a89f36790ec8cc776d7d11ce1dca5"
+ },
+ {
+  "rank": 130,
+  "name": "teleport-connect",
+  "version": "18.0.0-1",
+  "last_modified": 1752344543,
+  "class": "N",
+  "supported": [
+   {
+    "entry": "libappindicator-gtk3",
+    "name": "libappindicator-gtk3",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [],
+  "unsupported_count": 0,
+  "selection_sha256": "1374606cb661af4aba45977a616e7f2762dcae76efad01d5cdc681b9ae53bcb7"
+ },
+ {
+  "rank": 131,
+  "name": "selfoss-git",
+  "version": "2.17.r109.ge2dc9e1-1",
+  "last_modified": 1515110724,
+  "class": "N",
+  "supported": [
+   {
+    "entry": "apache",
+    "name": "apache",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "lighttpd",
+    "name": "lighttpd",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "nginx",
+    "name": "nginx",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "mariadb",
+    "name": "mariadb",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "postgresql",
+    "name": "postgresql",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "sqlite",
+    "name": "sqlite",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "php-sqlite",
+    "name": "php-sqlite",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "wget",
+    "name": "wget",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "curl",
+    "name": "curl",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [],
+  "unsupported_count": 0,
+  "selection_sha256": "1389a70bcecac626112db871d9278539f7f578cb9df8e2de109184fccff98b1f"
+ },
+ {
+  "rank": 132,
+  "name": "nftables-fullcone",
+  "version": "1:1.0.9-1",
+  "last_modified": 1703768789,
+  "class": "N",
+  "supported": [
+   {
+    "entry": "python",
+    "name": "python",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [],
+  "unsupported_count": 0,
+  "selection_sha256": "138ad09d38d10fd5b3e88211924be3349cc0c346162bf99dba5b754d1e014b18"
+ },
+ {
+  "rank": 133,
+  "name": "moonray",
+  "version": "1.4.0.0-1",
+  "last_modified": 1711584325,
+  "class": "N",
+  "supported": [
+   {
+    "entry": "intel-oneapi-mkl",
+    "name": "intel-oneapi-mkl",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [],
+  "unsupported_count": 0,
+  "selection_sha256": "1394f033b0146c0554a347e86696d2418a1d260143ade6d538f261b2d48564bc"
+ },
+ {
+  "rank": 134,
+  "name": "ocfs2-tools",
+  "version": "1.8.6-2",
+  "last_modified": 1558744000,
+  "class": "N",
+  "supported": [
+   {
+    "entry": "pacemaker",
+    "name": "pacemaker",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "corosync",
+    "name": "corosync",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [],
+  "unsupported_count": 0,
+  "selection_sha256": "139c2ced381f1b5c21424ed396ecf94c6fe820e5fb4d9854675317d11e568372"
+ },
+ {
+  "rank": 135,
+  "name": "linux-ck-autobuild",
+  "version": "0.9.0-3",
+  "last_modified": 1714669850,
+  "class": "N",
+  "supported": [
+   {
+    "entry": "fzf",
+    "name": "fzf",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "nginx-mainline",
+    "name": "nginx-mainline",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "modprobed-db",
+    "name": "modprobed-db",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "pacman-contrib",
+    "name": "pacman-contrib",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "repoctl",
+    "name": "repoctl",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [],
+  "unsupported_count": 0,
+  "selection_sha256": "139f7d6f47cc69fb5d2a2692bde0cb6445fe9bf9b79b5d72d2dff9d0d2e9a6f6"
+ },
+ {
+  "rank": 136,
+  "name": "python-varname-git",
+  "version": "0.13.0.r0.gea1ec82-4",
+  "last_modified": 1735045212,
+  "class": "N",
+  "supported": [
+   {
+    "entry": "python-asttokens",
+    "name": "python-asttokens",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "python-pure-eval",
+    "name": "python-pure-eval",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [],
+  "unsupported_count": 0,
+  "selection_sha256": "13b20d6b2ee9706939c68b6b2194ecd94198c22799c74d2cbdee2004bb3af327"
+ },
+ {
+  "rank": 137,
+  "name": "python-nvidia-dali",
+  "version": "1.51.0-1",
+  "last_modified": 1755091601,
+  "class": "N",
+  "supported": [
+   {
+    "entry": "python-pytorch",
+    "name": "python-pytorch",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "python-tensorflow",
+    "name": "python-tensorflow",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [],
+  "unsupported_count": 0,
+  "selection_sha256": "13b22291ebc9890aa01f4ef32fe8bd1552c37da00fe8b3e50bfa502d3b804e3c"
+ },
+ {
+  "rank": 138,
+  "name": "grails-docs",
+  "version": "6.0.0-2",
+  "last_modified": 1737106665,
+  "class": "N",
+  "supported": [
+   {
+    "entry": "grails-docs",
+    "name": "grails-docs",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "groovy",
+    "name": "groovy",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [],
+  "unsupported_count": 0,
+  "selection_sha256": "13e192d6567eef274c048e4b85a7f54eae41747893d045760be2f310ce453c11"
+ },
+ {
+  "rank": 139,
+  "name": "okteto-git",
+  "version": "3.2.0beta1.r21.g2b787c1-1",
+  "last_modified": 1734182808,
+  "class": "N",
+  "supported": [
+   {
+    "entry": "kubectl",
+    "name": "kubectl",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [],
+  "unsupported_count": 0,
+  "selection_sha256": "13e22810951af10b114ca826b46073d15eedb2b394757c9e16fecc8cc54514e0"
+ },
+ {
+  "rank": 140,
+  "name": "julia-loadpath",
+  "version": "1.0.1-1",
+  "last_modified": 1649457214,
+  "class": "N",
+  "supported": [
+   {
+    "entry": "julia",
+    "name": "julia",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [],
+  "unsupported_count": 0,
+  "selection_sha256": "1446020d66dc4fcf37c5ffc339383791e0e874867562499816d2a6e55e599135"
+ },
+ {
+  "rank": 141,
+  "name": "peasy-git",
+  "version": "v0.13.r0.g4e19030-1",
+  "last_modified": 1700008815,
+  "class": "N",
+  "supported": [
+   {
+    "entry": "python",
+    "name": "python",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "lua51",
+    "name": "lua51",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [],
+  "unsupported_count": 0,
+  "selection_sha256": "1468cc5af76e9a470a0466a145fa353c904912a11479c495d0a8f1f20ed3b1d4"
+ },
+ {
+  "rank": 142,
+  "name": "lsdn-git",
+  "version": "r438.14e8230-1",
+  "last_modified": 1518265246,
+  "class": "N",
+  "supported": [
+   {
+    "entry": "libvirt",
+    "name": "libvirt",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [],
+  "unsupported_count": 0,
+  "selection_sha256": "147d0acdd5d3a9dd1ebea1242f25d7958f27d128b817c39ff163ab8790844263"
+ },
+ {
+  "rank": 143,
+  "name": "nrf5x-sniffer",
+  "version": "0.8.0-1",
+  "last_modified": 1756076231,
+  "class": "N",
+  "supported": [
+   {
+    "entry": "nrf5x-command-line-tools",
+    "name": "nrf5x-command-line-tools",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "nrfconnect-appimage",
+    "name": "nrfconnect-appimage",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [],
+  "unsupported_count": 0,
+  "selection_sha256": "14aa200375a889e5930002575d2af8303b49327f30417162209b4fdd674822f5"
+ },
+ {
+  "rank": 144,
+  "name": "trackma-wrapper-git",
+  "version": "r21.9505c0e-1",
+  "last_modified": 1713822552,
+  "class": "N",
+  "supported": [
+   {
+    "entry": "vlc",
+    "name": "vlc",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "ani-cli",
+    "name": "ani-cli",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [],
+  "unsupported_count": 0,
+  "selection_sha256": "14c3137fbdf09500997dfa0ae20e44e73eea03f80c18fa1d2ca5f983b2463332"
+ },
+ {
+  "rank": 145,
+  "name": "sqltabs-bin",
+  "version": "1.0.0-1",
+  "last_modified": 1579271645,
+  "class": "N",
+  "supported": [
+   {
+    "entry": "nvm",
+    "name": "nvm",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "nodejs>=10",
+    "name": "nodejs",
+    "operator": ">=",
+    "version": "10"
+   }
+  ],
+  "unresolved": [],
+  "unsupported_count": 0,
+  "selection_sha256": "14d1c40ef3ede1678d9aae73d6201edc2ad1d4317d8e010f6e523748c6de2502"
+ },
+ {
+  "rank": 146,
+  "name": "claws-mail-title-superset",
+  "version": "4.1.1-1",
+  "last_modified": 1679583845,
+  "class": "N",
+  "supported": [
+   {
+    "entry": "python",
+    "name": "python",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "perl",
+    "name": "perl",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "spamassassin",
+    "name": "spamassassin",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "bogofilter",
+    "name": "bogofilter",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "libnotify",
+    "name": "libnotify",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "libcanberra",
+    "name": "libcanberra",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "dbus",
+    "name": "dbus",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "libxml2",
+    "name": "libxml2",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "curl",
+    "name": "curl",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "libarchive",
+    "name": "libarchive",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "libytnef",
+    "name": "libytnef",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "libgdata",
+    "name": "libgdata",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "poppler-glib",
+    "name": "poppler-glib",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "ghostscript",
+    "name": "ghostscript",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "libical",
+    "name": "libical",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "dillo",
+    "name": "dillo",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "webkit2gtk",
+    "name": "webkit2gtk",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "gumbo-parser",
+    "name": "gumbo-parser",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [],
+  "unsupported_count": 0,
+  "selection_sha256": "14d93ab815eaa987eaae7db0197afaf3b2d78dc28005528a4880721cf869a9b0"
+ },
+ {
+  "rank": 147,
+  "name": "xdroid-bin",
+  "version": "13.2.380-3",
+  "last_modified": 1749114602,
+  "class": "N",
+  "supported": [
+   {
+    "entry": "linux-headers",
+    "name": "linux-headers",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "linux-lts-headers",
+    "name": "linux-lts-headers",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "linux-zen-headers",
+    "name": "linux-zen-headers",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [],
+  "unsupported_count": 0,
+  "selection_sha256": "151cf3dcfe24f6a0e849c86dfde4f678af502bd2a8c98b97f973252b7e406c0c"
+ },
+ {
+  "rank": 148,
+  "name": "indicator-sensors-git",
+  "version": "0.9.r13.gab4487f-1",
+  "last_modified": 1565972086,
+  "class": "N",
+  "supported": [
+   {
+    "entry": "libxnvctrl",
+    "name": "libxnvctrl",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "libatasmart",
+    "name": "libatasmart",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "lm_sensors",
+    "name": "lm_sensors",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [],
+  "unsupported_count": 0,
+  "selection_sha256": "158a0fcd29b15698dd49dad37a5f4a639cd432c49b6061be93a32d56ec0f73b3"
+ },
+ {
+  "rank": 149,
+  "name": "mako-no-blur-git",
+  "version": "v1.6.r10.gfe7f494-1",
+  "last_modified": 1639837690,
+  "class": "N",
+  "supported": [
+   {
+    "entry": "jq",
+    "name": "jq",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [],
+  "unsupported_count": 0,
+  "selection_sha256": "1598ea747aa80968594c684182fe23f22b689761752acb7b6e39f7ec02019cd7"
+ },
+ {
+  "rank": 150,
+  "name": "solr-conf-drupal",
+  "version": "20160708-2",
+  "last_modified": 1471456473,
+  "class": "F",
+  "supported": [
+   {
+    "entry": "drupal",
+    "name": "drupal",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "aegir",
+    "name": "aegir",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "solr-undertow",
+    "name": "solr-undertow",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [
+   "solr-undertow"
+  ],
+  "unsupported_count": 0,
+  "selection_sha256": "159a1c455f033727b64b02c4324ea49b44445f9dba5d4c5cd0eee95e3acbe10b"
+ },
+ {
+  "rank": 151,
+  "name": "green-recorder-git",
+  "version": "3.2.8.r0.g6d4d44e-1",
+  "last_modified": 1609969306,
+  "class": "N",
+  "supported": [
+   {
+    "entry": "gnome-shell",
+    "name": "gnome-shell",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [],
+  "unsupported_count": 0,
+  "selection_sha256": "15d9933a345cd12605bd4c1db01d0b00a9939daacc2ad2eb9e61dbd8c23f4cfd"
+ },
+ {
+  "rank": 152,
+  "name": "yacd",
+  "version": "0.3.8-2",
+  "last_modified": 1701807562,
+  "class": "N",
+  "supported": [
+   {
+    "entry": "clash",
+    "name": "clash",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [],
+  "unsupported_count": 0,
+  "selection_sha256": "15dd3bd011a65196eb47a447069302a648c07dac8ce5acf8cbc2d8519ea4b2ea"
+ },
+ {
+  "rank": 153,
+  "name": "schroot-hybris",
+  "version": "1.6.10-18",
+  "last_modified": 1522118712,
+  "class": "N",
+  "supported": [
+   {
+    "entry": "btrfs-progs-unstable",
+    "name": "btrfs-progs-unstable",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "lvm2",
+    "name": "lvm2",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [],
+  "unsupported_count": 0,
+  "selection_sha256": "15e0b1974ebe03c3aaee3cbbc76504a41b1cf413f10837116a48b22db7124a42"
+ },
+ {
+  "rank": 154,
+  "name": "eureka-notes",
+  "version": "2.0.0-3",
+  "last_modified": 1674684973,
+  "class": "N",
+  "supported": [
+   {
+    "entry": "vi",
+    "name": "vi",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [],
+  "unsupported_count": 0,
+  "selection_sha256": "15f024858644eac13a49f53abbbd6dcef4f2b1d939e085008e3f7017f78233f1"
+ },
+ {
+  "rank": 155,
+  "name": "lundukecity-git",
+  "version": "r1.b5272fb-2",
+  "last_modified": 1791640669,
+  "class": "N",
+  "supported": [
+   {
+    "entry": "libpulse",
+    "name": "libpulse",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [],
+  "unsupported_count": 0,
+  "selection_sha256": "164e619d3052c7fbb14080e34cd9f10aab6232c099d89c8c3e145aae2f06b4b1"
+ },
+ {
+  "rank": 156,
+  "name": "linvstmanager-git",
+  "version": "1.1.1-2",
+  "last_modified": 1616366192,
+  "class": "F",
+  "supported": [
+   {
+    "entry": "jack",
+    "name": "jack",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "linvst-bin",
+    "name": "linvst-bin",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "linvst3-bin",
+    "name": "linvst3-bin",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "linvst-x-bin",
+    "name": "linvst-x-bin",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "linvst3-x-bin",
+    "name": "linvst3-x-bin",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [
+   "linvst3-x-bin"
+  ],
+  "unsupported_count": 0,
+  "selection_sha256": "1667fb7a61327c7d6bab1d85dfaab8c7f571f03c1e5d7958c26ddc4bbb5be9ca"
+ },
+ {
+  "rank": 157,
+  "name": "python-engineio3",
+  "version": "3.14.2-1",
+  "last_modified": 1612191188,
+  "class": "N",
+  "supported": [
+   {
+    "entry": "python-eventlet",
+    "name": "python-eventlet",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "python-aiohttp",
+    "name": "python-aiohttp",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "python-tornado",
+    "name": "python-tornado",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "python-gevent",
+    "name": "python-gevent",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "python-gevent-websocket",
+    "name": "python-gevent-websocket",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [],
+  "unsupported_count": 0,
+  "selection_sha256": "166aaa8c2b0efdad62319d45495f51c33c6ec0520527a382f376a5942b334e95"
+ },
+ {
+  "rank": 158,
+  "name": "gnome-shell-performance-unstable",
+  "version": "1:47.3-1",
+  "last_modified": 1737009443,
+  "class": "N",
+  "supported": [
+   {
+    "entry": "evolution-data-server",
+    "name": "evolution-data-server",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "gnome-bluetooth-3.0",
+    "name": "gnome-bluetooth-3.0",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "gnome-control-center",
+    "name": "gnome-control-center",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "gnome-disk-utility",
+    "name": "gnome-disk-utility",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "gst-plugin-pipewire",
+    "name": "gst-plugin-pipewire",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "gst-plugins-good",
+    "name": "gst-plugins-good",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "power-profiles-daemon",
+    "name": "power-profiles-daemon",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "python-gobject",
+    "name": "python-gobject",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "python-simplejson",
+    "name": "python-simplejson",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "switcheroo-control",
+    "name": "switcheroo-control",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [],
+  "unsupported_count": 0,
+  "selection_sha256": "167f02057daddac12e2466a0823da0c68b80994029aeca8fe0fc32d2903b2624"
+ },
+ {
+  "rank": 159,
+  "name": "android-x86-prrte",
+  "version": "3.0.11-1",
+  "last_modified": 1751830435,
+  "class": "F",
+  "supported": [
+   {
+    "entry": "android-x86-openssh",
+    "name": "android-x86-openssh",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [
+   "android-x86-openssh"
+  ],
+  "unsupported_count": 0,
+  "selection_sha256": "1686980ff88201639fc4259b470488fa07d1f072903dae914dbde2874cbd1582"
+ },
+ {
+  "rank": 160,
+  "name": "fcitx5-cn-meta",
+  "version": "5.0.23-2",
+  "last_modified": 1682211229,
+  "class": "N",
+  "supported": [
+   {
+    "entry": "fcitx5-qt4",
+    "name": "fcitx5-qt4",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "fcitx5-material-color",
+    "name": "fcitx5-material-color",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "fcitx5-nord",
+    "name": "fcitx5-nord",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "fcitx5-pinyin-moegirl",
+    "name": "fcitx5-pinyin-moegirl",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "fcitx5-pinyin-custom-pinyin-dictionary",
+    "name": "fcitx5-pinyin-custom-pinyin-dictionary",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [],
+  "unsupported_count": 0,
+  "selection_sha256": "168f94a007024025e2d9191fe476ebf4bddf63ee358c5b87a3afa6bb6c28a071"
+ },
+ {
+  "rank": 161,
+  "name": "forgecode-nu-git",
+  "version": "0.0.0.r0.g0000000-1",
+  "last_modified": 1776513168,
+  "class": "N",
+  "supported": [
+   {
+    "entry": "forge",
+    "name": "forge",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [],
+  "unsupported_count": 0,
+  "selection_sha256": "16a6ea7c21ebc83991e220dc111089a0de235474b6fd2dfa39a72bf5480171b1"
+ },
+ {
+  "rank": 162,
+  "name": "minetest-mod-scifi_nodes-git",
+  "version": "42.83a1a8c-1",
+  "last_modified": 1547299105,
+  "class": "F",
+  "supported": [
+   {
+    "entry": "minetest-usrdir_patch",
+    "name": "minetest-usrdir_patch",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "mesecons-git",
+    "name": "mesecons-git",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "minetest-mod-moreblocks-git",
+    "name": "minetest-mod-moreblocks-git",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [
+   "minetest-usrdir_patch"
+  ],
+  "unsupported_count": 0,
+  "selection_sha256": "16aea575c48b934ea42daf7cfe4089f36015beacbdbe5736d116b046ee37f9b8"
+ },
+ {
+  "rank": 163,
+  "name": "linux-lts-huawei-amd-audio",
+  "version": "6.1.38-1",
+  "last_modified": 1688820605,
+  "class": "N",
+  "supported": [
+   {
+    "entry": "wireless-regdb",
+    "name": "wireless-regdb",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "linux-firmware",
+    "name": "linux-firmware",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [],
+  "unsupported_count": 0,
+  "selection_sha256": "16f42a83429a283f73b1032aa7d922761a6e37cded1444cfa34a3540e4714ab4"
+ },
+ {
+  "rank": 164,
+  "name": "cppadcodegen-git",
+  "version": "r928.38d4f3b-1",
+  "last_modified": 1580002081,
+  "class": "N",
+  "supported": [
+   {
+    "entry": "eigen",
+    "name": "eigen",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "valgrind",
+    "name": "valgrind",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "clang",
+    "name": "clang",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "llvm",
+    "name": "llvm",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [],
+  "unsupported_count": 0,
+  "selection_sha256": "17368324472f348cd7ec81c2542955c04cdb597a06f8799949bf6846ddb5e0c9"
+ },
+ {
+  "rank": 165,
+  "name": "feh-preload-next-image-git",
+  "version": "r419.g44efa94-1",
+  "last_modified": 1692871350,
+  "class": "N",
+  "supported": [
+   {
+    "entry": "imagemagick",
+    "name": "imagemagick",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [],
+  "unsupported_count": 0,
+  "selection_sha256": "177dc58fb555df9d1dec680746239563a24703ec0896af8463867c1480dc7d88"
+ },
+ {
+  "rank": 166,
+  "name": "qtesseract5",
+  "version": "2.2-1",
+  "last_modified": 1549987829,
+  "class": "N",
+  "supported": [
+   {
+    "entry": "ogmrip",
+    "name": "ogmrip",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [],
+  "unsupported_count": 0,
+  "selection_sha256": "17bccab3fe24b8964da8a6d57161b68a6c55150bcc143bcfd5384c58f384eefd"
+ },
+ {
+  "rank": 167,
+  "name": "jdk16-adoptopenjdk",
+  "version": "16.0.2.u7-1",
+  "last_modified": 1633264478,
+  "class": "N",
+  "supported": [
+   {
+    "entry": "gtk2",
+    "name": "gtk2",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "gtk3",
+    "name": "gtk3",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [],
+  "unsupported_count": 0,
+  "selection_sha256": "17c90498e9c51f3b1ac3930999ca4ab185e4b545033a6680d15da20a4b8eaed0"
+ },
+ {
+  "rank": 168,
+  "name": "python-discord-git",
+  "version": "r4318.823d650e-1",
+  "last_modified": 1654095999,
+  "class": "N",
+  "supported": [
+   {
+    "entry": "python-pynacl",
+    "name": "python-pynacl",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "libffi",
+    "name": "libffi",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [],
+  "unsupported_count": 0,
+  "selection_sha256": "18060a377b611bb9677776dcca935a6bf29411bfd8f16fc83abe7cb7b91dd1ce"
+ },
+ {
+  "rank": 169,
+  "name": "coreos-cloudinit-git",
+  "version": "1.10.1.r0.g1cd1ecb-5",
+  "last_modified": 1462587147,
+  "class": "F",
+  "supported": [
+   {
+    "entry": "update-ssh-keys",
+    "name": "update-ssh-keys",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [
+   "update-ssh-keys"
+  ],
+  "unsupported_count": 0,
+  "selection_sha256": "180ffe7bddc9f6fc7dd6323b90451ad58f30d7d0d01d8ae641f00a720e69eef1"
+ },
+ {
+  "rank": 170,
+  "name": "android-riscv64-libwmf",
+  "version": "0.2.13-4",
+  "last_modified": 1770390758,
+  "class": "N",
+  "supported": [
+   {
+    "entry": "android-riscv64-gdk-pixbuf2",
+    "name": "android-riscv64-gdk-pixbuf2",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [],
+  "unsupported_count": 0,
+  "selection_sha256": "1818162f01d0516ab6c134a15bb09556201d17075e2a1a6bd80e450bb35fb739"
+ },
+ {
+  "rank": 171,
+  "name": "gjay-bin",
+  "version": "0.3.2-1",
+  "last_modified": 1728758641,
+  "class": "N",
+  "supported": [
+   {
+    "entry": "audacious",
+    "name": "audacious",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "libmpdclient",
+    "name": "libmpdclient",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "vorbis-tools",
+    "name": "vorbis-tools",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [],
+  "unsupported_count": 0,
+  "selection_sha256": "183c69552ab69c96ab84e70a4893bb11b448e289c505091554254ef7c2ce51ce"
+ },
+ {
+  "rank": 172,
+  "name": "foxdot",
+  "version": "0.8.12-3",
+  "last_modified": 1710889409,
+  "class": "N",
+  "supported": [
+   {
+    "entry": "sc3-plugins",
+    "name": "sc3-plugins",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [],
+  "unsupported_count": 0,
+  "selection_sha256": "1897b1cc7b39e99afdba8bea8a2ca3196eef04808236a2318338c5af037ef9f6"
+ },
+ {
+  "rank": 173,
+  "name": "mongodb50",
+  "version": "5.0.31-1",
+  "last_modified": 1745173322,
+  "class": "N",
+  "supported": [
+   {
+    "entry": "mongodb-tools",
+    "name": "mongodb-tools",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "mongosh-bin",
+    "name": "mongosh-bin",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [],
+  "unsupported_count": 0,
+  "selection_sha256": "189d285275e5b3512b3458f5f73c7929346acdab9b73f45a179b52a1251e19b2"
+ },
+ {
+  "rank": 174,
+  "name": "android-x86-libheif",
+  "version": "1.21.2-1",
+  "last_modified": 1769526581,
+  "class": "N",
+  "supported": [
+   {
+    "entry": "android-x86-libjpeg",
+    "name": "android-x86-libjpeg",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "android-x86-libpng",
+    "name": "android-x86-libpng",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "android-x86-dav1d",
+    "name": "android-x86-dav1d",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "android-x86-ffmpeg",
+    "name": "android-x86-ffmpeg",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "android-x86-svt-av1",
+    "name": "android-x86-svt-av1",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "android-x86-rav1e",
+    "name": "android-x86-rav1e",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [],
+  "unsupported_count": 0,
+  "selection_sha256": "18c201d01007d33c3bc10b518e3ee491f44db177cfb6cfadfe5112a4139927a3"
+ },
+ {
+  "rank": 175,
+  "name": "python-zodb",
+  "version": "5.8.1-1",
+  "last_modified": 1689765042,
+  "class": "N",
+  "supported": [
+   {
+    "entry": "python-btreefolder2",
+    "name": "python-btreefolder2",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [],
+  "unsupported_count": 0,
+  "selection_sha256": "190b63ca2681a4b79f7d44dd38289997e00f801b90eeb9a740994e71e659e787"
+ },
+ {
+  "rank": 176,
+  "name": "python-easyocr-git",
+  "version": "1.6.2.r594.19db7ba-1",
+  "last_modified": 1684513685,
+  "class": "N",
+  "supported": [
+   {
+    "entry": "python-torchvision-cuda>=0.5",
+    "name": "python-torchvision-cuda",
+    "operator": ">=",
+    "version": "0.5"
+   }
+  ],
+  "unresolved": [],
+  "unsupported_count": 0,
+  "selection_sha256": "191185156e60325b14d278b6c6be5c80c2e08bc63c38e6f2d78e08aa0719572c"
+ },
+ {
+  "rank": 177,
+  "name": "smalltalk",
+  "version": "3.2.91-13",
+  "last_modified": 1680370382,
+  "class": "N",
+  "supported": [
+   {
+    "entry": "sqlite",
+    "name": "sqlite",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "tk",
+    "name": "tk",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [],
+  "unsupported_count": 0,
+  "selection_sha256": "192fd1d6527e17059cbd4610c51027bda9f76e5745c8cf80290553fd913ba4ee"
+ },
+ {
+  "rank": 178,
+  "name": "funkin-psych-git",
+  "version": "0.7.3.r0.g2dfa2777-2",
+  "last_modified": 1706475087,
+  "class": "N",
+  "supported": [
+   {
+    "entry": "vlc",
+    "name": "vlc",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "gamemode",
+    "name": "gamemode",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [],
+  "unsupported_count": 0,
+  "selection_sha256": "195c556ee6f2f7b40ada5b5a06b747c0d017d6e696e04fb8b2b75d4544904ff6"
+ },
+ {
+  "rank": 179,
+  "name": "mapdamage",
+  "version": "2.0.9-1",
+  "last_modified": 1567940391,
+  "class": "N",
+  "supported": [
+   {
+    "entry": "r",
+    "name": "r",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [],
+  "unsupported_count": 0,
+  "selection_sha256": "19603d06da970de7f67fc0baf17c3a2ae4d42365a07cf9f41144d4556217445e"
+ },
+ {
+  "rank": 180,
+  "name": "travertine",
+  "version": "175-2",
+  "last_modified": 1614758424,
+  "class": "N",
+  "supported": [
+   {
+    "entry": "tar",
+    "name": "tar",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "nmap-netcat",
+    "name": "nmap-netcat",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [],
+  "unsupported_count": 0,
+  "selection_sha256": "199b8bacc8d9f442c22ea3cfd8e803f72c2fa8fabab36a673c1c856ebf9a58a7"
+ },
+ {
+  "rank": 181,
+  "name": "mythes-tr",
+  "version": "r77.491563f-1",
+  "last_modified": 1582709749,
+  "class": "N",
+  "supported": [
+   {
+    "entry": "libmythes",
+    "name": "libmythes",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [],
+  "unsupported_count": 0,
+  "selection_sha256": "19e42b784dcf45bad1b88123c89c5d179c47b7028a1403fbeb45f065d519a0e3"
+ },
+ {
+  "rank": 182,
+  "name": "whispers-vulkan-bin",
+  "version": "0.2.4-1",
+  "last_modified": 1782588094,
+  "class": "N",
+  "supported": [
+   {
+    "entry": "python",
+    "name": "python",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "vulkan-radeon",
+    "name": "vulkan-radeon",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "vulkan-driver",
+    "name": "vulkan-driver",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [],
+  "unsupported_count": 0,
+  "selection_sha256": "19f60f180b54607edae2978c70b375eb961bc5a3ff2528a95c5b779965a2cdab"
+ },
+ {
+  "rank": 183,
+  "name": "citbx4gitlab",
+  "version": "8.1.1-1",
+  "last_modified": 1640861621,
+  "class": "N",
+  "supported": [
+   {
+    "entry": "git-lfs",
+    "name": "git-lfs",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [],
+  "unsupported_count": 0,
+  "selection_sha256": "1a00fbf73f8b3f34b8b22572a241ba3d6c02f145e915d955adc09f932a3a2aeb"
+ },
+ {
+  "rank": 184,
+  "name": "papermc-14",
+  "version": "1.14.4+b245-1",
+  "last_modified": 1660166159,
+  "class": "N",
+  "supported": [
+   {
+    "entry": "tar",
+    "name": "tar",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "netcat",
+    "name": "netcat",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [],
+  "unsupported_count": 0,
+  "selection_sha256": "1a104778543b38dec4e3bc6b48cabf28084171b06596d97d7c518df38a7ff1a0"
+ },
+ {
+  "rank": 185,
+  "name": "jans-config-fido",
+  "version": "1.1.3-1",
+  "last_modified": 1720801365,
+  "class": "N",
+  "supported": [
+   {
+    "entry": "opendj",
+    "name": "opendj",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "jetty",
+    "name": "jetty",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "redis",
+    "name": "redis",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [],
+  "unsupported_count": 0,
+  "selection_sha256": "1a1396ecb63f09ad2daf1301d92b7518f0136a56ec017f502e4041b78d37fef8"
+ },
+ {
+  "rank": 186,
+  "name": "aarchup-git",
+  "version": "2.1.7-1",
+  "last_modified": 1646767147,
+  "class": "N",
+  "supported": [
+   {
+    "entry": "auracle",
+    "name": "auracle",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [],
+  "unsupported_count": 0,
+  "selection_sha256": "1a2dd78bbe6ad856bfc3fed6bae8d99de6cce0ba23daf48591244af72e5e8078"
+ },
+ {
+  "rank": 187,
+  "name": "android-armv7a-eabi-hidapi",
+  "version": "0.15.0-1",
+  "last_modified": 1768315298,
+  "class": "N",
+  "supported": [
+   {
+    "entry": "android-armv7a-eabi-libusb",
+    "name": "android-armv7a-eabi-libusb",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [],
+  "unsupported_count": 0,
+  "selection_sha256": "1aa96dbf7ef48a002323ebb9a924990c2e7b3449634ba3a3caf54eb3732a0799"
+ },
+ {
+  "rank": 188,
+  "name": "niftyreg",
+  "version": "1.3.9-1",
+  "last_modified": 1521732200,
+  "class": "N",
+  "supported": [
+   {
+    "entry": "cuda",
+    "name": "cuda",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [],
+  "unsupported_count": 0,
+  "selection_sha256": "1ad1acddb01f771d01374793a35240631877c13d7a574c26e64cef2749a25f1c"
+ },
+ {
+  "rank": 189,
+  "name": "brother-mfc-j460dw",
+  "version": "1.0.0-0",
+  "last_modified": 1516862268,
+  "class": "N",
+  "supported": [
+   {
+    "entry": "brscan4",
+    "name": "brscan4",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "brscan-skey",
+    "name": "brscan-skey",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [],
+  "unsupported_count": 0,
+  "selection_sha256": "1ad892ecd0630dff75ac8c649a9561af6f4af9e4aa2a947caf002b5dc63d39bf"
+ },
+ {
+  "rank": 190,
+  "name": "unicodemoticon",
+  "version": "3.0.0-1",
+  "last_modified": 1493758462,
+  "class": "N",
+  "supported": [
+   {
+    "entry": "ttf-symbola",
+    "name": "ttf-symbola",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "noto-fonts-emoji",
+    "name": "noto-fonts-emoji",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "noto-fonts",
+    "name": "noto-fonts",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "ttf-freefont",
+    "name": "ttf-freefont",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "ttf-ancient-fonts",
+    "name": "ttf-ancient-fonts",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [],
+  "unsupported_count": 0,
+  "selection_sha256": "1b28cf258f47a81b7124aeb656f462ce91a5cbae2ac559054f87c94f973792e6"
+ },
+ {
+  "rank": 191,
+  "name": "pdf_extbook-git",
+  "version": "r5.f0de5fa-1",
+  "last_modified": 1713763066,
+  "class": "F",
+  "supported": [
+   {
+    "entry": "qpdf",
+    "name": "qpdf",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "pdfjam",
+    "name": "pdfjam",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [
+   "pdfjam"
+  ],
+  "unsupported_count": 0,
+  "selection_sha256": "1b2da159dc049a64e3f0f9a206ef8a0d4e1bbd69c73b9fc48af05d51f76d03dd"
+ },
+ {
+  "rank": 192,
+  "name": "krillinai-bin",
+  "version": "2.1.0-1",
+  "last_modified": 1781732882,
+  "class": "N",
+  "supported": [
+   {
+    "entry": "ollama",
+    "name": "ollama",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [],
+  "unsupported_count": 0,
+  "selection_sha256": "1b39245feac6a59cdd729fb701240f6cc28585ba44add8ad01f28bac1b802a9a"
+ },
+ {
+  "rank": 193,
+  "name": "monica-crm",
+  "version": "4.0.0-1",
+  "last_modified": 1680883185,
+  "class": "N",
+  "supported": [
+   {
+    "entry": "mariadb",
+    "name": "mariadb",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "nginx",
+    "name": "nginx",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "php-redis",
+    "name": "php-redis",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [],
+  "unsupported_count": 0,
+  "selection_sha256": "1b6dd951dd64ef514850d7f882b8761f63d93eca9fb15d1e976cf41b488b4b69"
+ },
+ {
+  "rank": 194,
+  "name": "r-rnaseqr",
+  "version": "1.16.0-4",
+  "last_modified": 1682757531,
+  "class": "F",
+  "supported": [
+   {
+    "entry": "r-grid",
+    "name": "r-grid",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "r-knitr",
+    "name": "r-knitr",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "r-png",
+    "name": "r-png",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "r-rmarkdown",
+    "name": "r-rmarkdown",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "r-rnaseqrdata",
+    "name": "r-rnaseqrdata",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [
+   "r-rnaseqrdata"
+  ],
+  "unsupported_count": 0,
+  "selection_sha256": "1b725a4d92a7f7f101b424fbb3cf769753d791c057a5d092684966b685b0fd37"
+ },
+ {
+  "rank": 195,
+  "name": "fogtrack",
+  "version": "0.4.8-2",
+  "last_modified": 1588592423,
+  "class": "N",
+  "supported": [
+   {
+    "entry": "rofi",
+    "name": "rofi",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [],
+  "unsupported_count": 0,
+  "selection_sha256": "1b8c30b775976a8d5e8cb988f5396584cf76b6d2b7c6aabee064df77804aa8fe"
+ },
+ {
+  "rank": 196,
+  "name": "electron-ssr",
+  "version": "0.2.7-2",
+  "last_modified": 1561903198,
+  "class": "N",
+  "supported": [
+   {
+    "entry": "libsodium",
+    "name": "libsodium",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [],
+  "unsupported_count": 0,
+  "selection_sha256": "1b9a03a503de3a13752d5b4b876525b0b69ffd1ef9733608612c289bb36fa29b"
+ },
+ {
+  "rank": 197,
+  "name": "android-riscv64-vamp-plugin-sdk",
+  "version": "2.10.0-1",
+  "last_modified": 1742419281,
+  "class": "N",
+  "supported": [
+   {
+    "entry": "android-riscv64-libsndfile",
+    "name": "android-riscv64-libsndfile",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [],
+  "unsupported_count": 0,
+  "selection_sha256": "1bdd6b7755d0fb9f656b40a3e6a2bbd2374eddf6267c0f892758450401c4e9b0"
+ },
+ {
+  "rank": 198,
+  "name": "trueline-git",
+  "version": "r43.c9f93a8-2",
+  "last_modified": 1597185730,
+  "class": "F",
+  "supported": [
+   {
+    "entry": "nerd-fonts-jetbrains-mono",
+    "name": "nerd-fonts-jetbrains-mono",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [
+   "nerd-fonts-jetbrains-mono"
+  ],
+  "unsupported_count": 0,
+  "selection_sha256": "1c849298f3d6181eae6a1e25906d8d2389b9e963e7cce45b04caf6a9aa7ab0ed"
+ },
+ {
+  "rank": 199,
+  "name": "arduino-samd-core",
+  "version": "1.8.6-3",
+  "last_modified": 1612356001,
+  "class": "N",
+  "supported": [
+   {
+    "entry": "arduino",
+    "name": "arduino",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "avrdude",
+    "name": "avrdude",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "bossa",
+    "name": "bossa",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [],
+  "unsupported_count": 0,
+  "selection_sha256": "1ccce80b6f22475b35a6ec0ae1939806f0b904dce30fbbf783872b13016a174d"
+ },
+ {
+  "rank": 200,
+  "name": "osu",
+  "version": "20260811-1",
+  "last_modified": 1786462702,
+  "class": "N",
+  "supported": [
+   {
+    "entry": "pipewire-pulse",
+    "name": "pipewire-pulse",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [],
+  "unsupported_count": 0,
+  "selection_sha256": "1cf06f7d0ff0f13e6ed5f41ce5b4c17a8657a515e0728e44768854c2587a7040"
+ },
+ {
+  "rank": 201,
+  "name": "showcase-git",
+  "version": "r7-1",
+  "last_modified": 1461632297,
+  "class": "N",
+  "supported": [
+   {
+    "entry": "xf86-video-intel",
+    "name": "xf86-video-intel",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [],
+  "unsupported_count": 0,
+  "selection_sha256": "1d60beb3e84b7635a0817724776610477557109730e3ffdda46dc53717919b10"
+ },
+ {
+  "rank": 202,
+  "name": "aquaria-ose",
+  "version": "1.1.3+o1.002-1",
+  "last_modified": 1781269566,
+  "class": "N",
+  "supported": [
+   {
+    "entry": "aquaria-data-hib",
+    "name": "aquaria-data-hib",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [],
+  "unsupported_count": 0,
+  "selection_sha256": "1d814a25e526981ac30c9add6e5ab5bda1b893adf23634cda958ed86f1e6b677"
+ },
+ {
+  "rank": 203,
+  "name": "whispers-git",
+  "version": "0.2.1.r0.g8992b01-1",
+  "last_modified": 1776035929,
+  "class": "N",
+  "supported": [
+   {
+    "entry": "python",
+    "name": "python",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [],
+  "unsupported_count": 0,
+  "selection_sha256": "1ddca89446b77629c145bc3f8381aaf54ceb19894c06eedb0d3ee92a7adef1ac"
+ },
+ {
+  "rank": 204,
+  "name": "android-x86-lv2",
+  "version": "1.18.10-2",
+  "last_modified": 1721488405,
+  "class": "N",
+  "supported": [
+   {
+    "entry": "android-x86-sord",
+    "name": "android-x86-sord",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [],
+  "unsupported_count": 0,
+  "selection_sha256": "1df20fd8b25a7a8e27b9207d291a1c48f43e5d714ec5ac0b754ce038cf66e0cb"
+ },
+ {
+  "rank": 205,
+  "name": "macports-base",
+  "version": "1:2.5.4-6",
+  "last_modified": 1558298240,
+  "class": "N",
+  "supported": [
+   {
+    "entry": "rsync",
+    "name": "rsync",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "nmtree",
+    "name": "nmtree",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [],
+  "unsupported_count": 0,
+  "selection_sha256": "1e0fbf7cfdc311283298f157e313d80939984908250c27647f6fdffc147dfd33"
+ },
+ {
+  "rank": 206,
+  "name": "scalable-cli-bin",
+  "version": "1.3.0-1",
+  "last_modified": 1794338224,
+  "class": "N",
+  "supported": [
+   {
+    "entry": "org.freedesktop.secrets",
+    "name": "org.freedesktop.secrets",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [],
+  "unsupported_count": 0,
+  "selection_sha256": "1e610d57f35643b5f9d88cc835fefd6d0a8877f4e925b163e56c4755ae99d094"
+ },
+ {
+  "rank": 207,
+  "name": "mosdns-git",
+  "version": "r825.a281fdb-1",
+  "last_modified": 1699437487,
+  "class": "N",
+  "supported": [
+   {
+    "entry": "bash-completion",
+    "name": "bash-completion",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "zsh-completions",
+    "name": "zsh-completions",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [],
+  "unsupported_count": 0,
+  "selection_sha256": "1e8eee63c1a0c1c20ef0571c124034947515fadd729a9fe72f27c19faf085408"
+ },
+ {
+  "rank": 208,
+  "name": "aegir-hostmaster",
+  "version": "7.x_3.10-1",
+  "last_modified": 1491216483,
+  "class": "N",
+  "supported": [
+   {
+    "entry": "dehydrated",
+    "name": "dehydrated",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [],
+  "unsupported_count": 0,
+  "selection_sha256": "1ea8c4328c8ab01a39130ff748acd8d09b664209efbca0c31743012bdd93d118"
+ },
+ {
+  "rank": 209,
+  "name": "all-repos",
+  "version": "1.27.0-1",
+  "last_modified": 1726226877,
+  "class": "N",
+  "supported": [
+   {
+    "entry": "python-pre-commit",
+    "name": "python-pre-commit",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "python-yaml",
+    "name": "python-yaml",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "jq",
+    "name": "jq",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [],
+  "unsupported_count": 0,
+  "selection_sha256": "1f121de1aabdd64be7dec1f1acd10ed21b7d02f12c0557a46d54d1341bd01654"
+ },
+ {
+  "rank": 210,
+  "name": "python-flask-api",
+  "version": "3.0.post1-2",
+  "last_modified": 1656034586,
+  "class": "N",
+  "supported": [
+   {
+    "entry": "python-markdown",
+    "name": "python-markdown",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [],
+  "unsupported_count": 0,
+  "selection_sha256": "1f21d85562fecc4c687f875b4d72111ab3e18d4c171de216218fb4ff5187a6b2"
+ },
+ {
+  "rank": 211,
+  "name": "python-sphinx-git",
+  "version": "r14026.f6e7878ec-1",
+  "last_modified": 1578576918,
+  "class": "N",
+  "supported": [
+   {
+    "entry": "texlive-latexextra",
+    "name": "texlive-latexextra",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [],
+  "unsupported_count": 0,
+  "selection_sha256": "1f5535690125d0c811ffc9c17a0461502a781b93d5b82da77d8fcaea0274187c"
+ },
+ {
+  "rank": 212,
+  "name": "server-manager-portal",
+  "version": "1.9.0-2",
+  "last_modified": 1786495070,
+  "class": "N",
+  "supported": [
+   {
+    "entry": "python-flask",
+    "name": "python-flask",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "python-flask-cors",
+    "name": "python-flask-cors",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "python-requests",
+    "name": "python-requests",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "python-jsonschema",
+    "name": "python-jsonschema",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "python-pyjwt",
+    "name": "python-pyjwt",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "python-plexapi",
+    "name": "python-plexapi",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "python-psutil",
+    "name": "python-psutil",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "python-pillow",
+    "name": "python-pillow",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "python-bcrypt",
+    "name": "python-bcrypt",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "python-werkzeug",
+    "name": "python-werkzeug",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "gunicorn",
+    "name": "gunicorn",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [],
+  "unsupported_count": 0,
+  "selection_sha256": "1fb0ab9e02fafaa76a2c4553082d42ac2735e6ed981550fadcec1e04b5ee35bf"
+ },
+ {
+  "rank": 213,
+  "name": "retrosmart-kvantum-theme",
+  "version": "1.0b-1",
+  "last_modified": 1552333693,
+  "class": "N",
+  "supported": [
+   {
+    "entry": "xcursor-retrosmart",
+    "name": "xcursor-retrosmart",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "retrosmart-aurorae-themes",
+    "name": "retrosmart-aurorae-themes",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "retrosmart-icon-theme",
+    "name": "retrosmart-icon-theme",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "retrosmart-xfwm4-themes",
+    "name": "retrosmart-xfwm4-themes",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "retrosmart-openbox-themes",
+    "name": "retrosmart-openbox-themes",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [],
+  "unsupported_count": 0,
+  "selection_sha256": "1fc7e5422242554b0c635d9e7b20f134d950a0eaff98b29de8174005339f0c1c"
+ },
+ {
+  "rank": 214,
+  "name": "lsp-plugins-noicons",
+  "version": "1.2.3-2",
+  "last_modified": 1670144533,
+  "class": "N",
+  "supported": [
+   {
+    "entry": "jack",
+    "name": "jack",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "ladspa-host",
+    "name": "ladspa-host",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "lsp-plugins-docs",
+    "name": "lsp-plugins-docs",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "lv2-host",
+    "name": "lv2-host",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "vst-host",
+    "name": "vst-host",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [],
+  "unsupported_count": 0,
+  "selection_sha256": "2061a9d812dc2ec0832d302b498158f8fa1485d635e14d4e9d5c8c117af368b2"
+ },
+ {
+  "rank": 215,
+  "name": "systemd-named-netns",
+  "version": "2.20200516-1",
+  "last_modified": 1589623564,
+  "class": "N",
+  "supported": [
+   {
+    "entry": "iptables",
+    "name": "iptables",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "dhclient",
+    "name": "dhclient",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [],
+  "unsupported_count": 0,
+  "selection_sha256": "208be020010291e2f8a5cf26c2425c3b11965c8b22df464b8cdfe0f4dd5f71e6"
+ },
+ {
+  "rank": 216,
+  "name": "key-exe-bin",
+  "version": "2.8.0-1",
+  "last_modified": 1616789663,
+  "class": "N",
+  "supported": [
+   {
+    "entry": "z3",
+    "name": "z3",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "yices",
+    "name": "yices",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [],
+  "unsupported_count": 0,
+  "selection_sha256": "20b84fa150b2bb564f5240a0bde7823e10d3f6209a641d8ef1a12b01dacdb5dc"
+ },
+ {
+  "rank": 217,
+  "name": "kino-tui",
+  "version": "0.6.0-1",
+  "last_modified": 1788620353,
+  "class": "N",
+  "supported": [
+   {
+    "entry": "mpv",
+    "name": "mpv",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "vlc",
+    "name": "vlc",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "xdg-utils",
+    "name": "xdg-utils",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [],
+  "unsupported_count": 0,
+  "selection_sha256": "2130a053fa5e39fc60f55b09103312e8990ae83334130fdedd0deda7c719d2d2"
+ },
+ {
+  "rank": 218,
+  "name": "renpy-sdk-launcher",
+  "version": "8.4.1.25072401-1",
+  "last_modified": 1754836298,
+  "class": "N",
+  "supported": [
+   {
+    "entry": "kdialog",
+    "name": "kdialog",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "zenity",
+    "name": "zenity",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [],
+  "unsupported_count": 0,
+  "selection_sha256": "21826998cf0ba951cebdae89ae2edd06190f9878e6e83d80d0f04fbcdd8f1c36"
+ },
+ {
+  "rank": 219,
+  "name": "connman-systemd-resolved",
+  "version": "1.43-1",
+  "last_modified": 1726626768,
+  "class": "N",
+  "supported": [
+   {
+    "entry": "bluez",
+    "name": "bluez",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "iwd",
+    "name": "iwd",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "openconnect",
+    "name": "openconnect",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "openvpn",
+    "name": "openvpn",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "pptpclient",
+    "name": "pptpclient",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "wpa_supplicant",
+    "name": "wpa_supplicant",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [],
+  "unsupported_count": 0,
+  "selection_sha256": "21c7e9832f6b00c3dbf421270cc24c312faa8ea4dd932aec7e65fb224f67a148"
+ },
+ {
+  "rank": 220,
+  "name": "picsimlab",
+  "version": "0.8.11-1",
+  "last_modified": 1662477804,
+  "class": "N",
+  "supported": [
+   {
+    "entry": "cutecom",
+    "name": "cutecom",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "tty0tty",
+    "name": "tty0tty",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [],
+  "unsupported_count": 0,
+  "selection_sha256": "21e0c883147770915858dad0ae8392eaef8ee0620d63af57d688bab0ade12ae7"
+ },
+ {
+  "rank": 221,
+  "name": "styli.sh-git",
+  "version": "r114.9535177-1",
+  "last_modified": 1665146103,
+  "class": "N",
+  "supported": [
+   {
+    "entry": "feh",
+    "name": "feh",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "nitrogen",
+    "name": "nitrogen",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "python-pywal",
+    "name": "python-pywal",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [],
+  "unsupported_count": 0,
+  "selection_sha256": "22173d48777c848fb39c3dc532d2e63127cfb5803eaec50049304deaf2b287cd"
+ },
+ {
+  "rank": 222,
+  "name": "python-django-otp",
+  "version": "1.3.0-1",
+  "last_modified": 1701202739,
+  "class": "N",
+  "supported": [
+   {
+    "entry": "python-qrcode",
+    "name": "python-qrcode",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [],
+  "unsupported_count": 0,
+  "selection_sha256": "22194e6440da5df07caf0a39b95504c22faef3015d0bda5d0d4209228687fc7e"
+ },
+ {
+  "rank": 223,
+  "name": "airwallex-cli",
+  "version": "0.4.2-2",
+  "last_modified": 1791193312,
+  "class": "N",
+  "supported": [
+   {
+    "entry": "bash-completion",
+    "name": "bash-completion",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [],
+  "unsupported_count": 0,
+  "selection_sha256": "2222b38fb0a04241082c5b7c3f978188dfc5e7b4b09d8b850e4ff53358c96521"
+ },
+ {
+  "rank": 224,
+  "name": "ceres-solver-git",
+  "version": "2.2.0.r135.gf9b7b6651-1",
+  "last_modified": 1760551370,
+  "class": "N",
+  "supported": [
+   {
+    "entry": "openmp",
+    "name": "openmp",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "cuda",
+    "name": "cuda",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "cudss",
+    "name": "cudss",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [],
+  "unsupported_count": 0,
+  "selection_sha256": "222a11e6830b812e016c4e7a7b76f335a5840bfffd35d307635de1b9d13f79d5"
+ },
+ {
+  "rank": 225,
+  "name": "android-desktop-x86-64-system-image",
+  "version": "33_r01-4",
+  "last_modified": 1693940725,
+  "class": "N",
+  "supported": [
+   {
+    "entry": "qemu",
+    "name": "qemu",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "libvirt",
+    "name": "libvirt",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [],
+  "unsupported_count": 0,
+  "selection_sha256": "222e57cc39ff3dfbcb018434c328056509171e414d717f871d1129a4bc43cac4"
+ },
+ {
+  "rank": 226,
+  "name": "ecwolf-git",
+  "version": "1.3.3.r365.g0fc332d-1",
+  "last_modified": 1617965070,
+  "class": "N",
+  "supported": [
+   {
+    "entry": "wolf3d-shareware",
+    "name": "wolf3d-shareware",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [],
+  "unsupported_count": 0,
+  "selection_sha256": "2261170f1bac7edcef8494158258433beef141b95ae173368f0fa89ddf324c34"
+ },
+ {
+  "rank": 227,
+  "name": "widelands-maps-rttr",
+  "version": "r8.20240404.dfb9923-1",
+  "last_modified": 1716886258,
+  "class": "N",
+  "supported": [
+   {
+    "entry": "widelands",
+    "name": "widelands",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [],
+  "unsupported_count": 0,
+  "selection_sha256": "22680b7a49ca16e9ffcf9bbeaf01e8c4d349466309bbdd96315f03b75fac3b97"
+ },
+ {
+  "rank": 228,
+  "name": "opencolorio-git",
+  "version": "1.0.8.r586.gbc88857f-1",
+  "last_modified": 1612214798,
+  "class": "N",
+  "supported": [
+   {
+    "entry": "python",
+    "name": "python",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [],
+  "unsupported_count": 0,
+  "selection_sha256": "228e10f4c3ba66cc72071c4f98b44c360ea69eb3e48de6b94fc84f6f696a3dad"
+ },
+ {
+  "rank": 229,
+  "name": "android-tv-x86-system-image-22",
+  "version": "5.1_r03-1",
+  "last_modified": 1480180772,
+  "class": "F",
+  "supported": [
+   {
+    "entry": "qemu-kvm",
+    "name": "qemu-kvm",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "libvirt",
+    "name": "libvirt",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [
+   "qemu-kvm"
+  ],
+  "unsupported_count": 0,
+  "selection_sha256": "22ce190c5b54a1b391c3819a8b13d30a7dc5c050bae17e5886a030c0e853614c"
+ },
+ {
+  "rank": 230,
+  "name": "python-pyraf",
+  "version": "2.2.2-1",
+  "last_modified": 1717968867,
+  "class": "N",
+  "supported": [
+   {
+    "entry": "ipython",
+    "name": "ipython",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [],
+  "unsupported_count": 0,
+  "selection_sha256": "22dcf34615e156801931d5113efed4f15c42bf1f894ec1f92dea92f508f0e0b2"
+ },
+ {
+  "rank": 231,
+  "name": "ipts-uapi-dkms-git",
+  "version": "1:r138.e66f2fe-1",
+  "last_modified": 1629868998,
+  "class": "N",
+  "supported": [
+   {
+    "entry": "iptsd",
+    "name": "iptsd",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [],
+  "unsupported_count": 0,
+  "selection_sha256": "22e5085e2cbc7f10a5a803c30da600bf271eb200e1cc64e972f413104b4fe3c3"
+ },
+ {
+  "rank": 232,
+  "name": "geiser",
+  "version": "0.12-1",
+  "last_modified": 1617318369,
+  "class": "N",
+  "supported": [
+   {
+    "entry": "racket",
+    "name": "racket",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "guile",
+    "name": "guile",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "chicken",
+    "name": "chicken",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [],
+  "unsupported_count": 0,
+  "selection_sha256": "22f46d3f67e7bbc668e652dbdce6e89e6d79e40d9cddfb90a426cf82cdf4a345"
+ },
+ {
+  "rank": 233,
+  "name": "python-espnet-git",
+  "version": "202304-1",
+  "last_modified": 1690136867,
+  "class": "N",
+  "supported": [
+   {
+    "entry": "sox",
+    "name": "sox",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "python-espnet-model-zoo-git",
+    "name": "python-espnet-model-zoo-git",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [],
+  "unsupported_count": 0,
+  "selection_sha256": "22ff5c0e87e81516b9d25b05f89084cedc1633bbe2da53f837edef5dfd8611ae"
+ },
+ {
+  "rank": 234,
+  "name": "arrayfire",
+  "version": "3.9.0-18",
+  "last_modified": 1757442206,
+  "class": "N",
+  "supported": [
+   {
+    "entry": "cuda",
+    "name": "cuda",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "nvidia-utils",
+    "name": "nvidia-utils",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "cudnn",
+    "name": "cudnn",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "opencl-driver",
+    "name": "opencl-driver",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "ocl-icd",
+    "name": "ocl-icd",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [],
+  "unsupported_count": 0,
+  "selection_sha256": "2304e0510d0dab9e69ab95973d0f9e641231d0d18fb1075f1ad0150d54d8e5a0"
+ },
+ {
+  "rank": 235,
+  "name": "deepin-terminal-git",
+  "version": "3.2.7.1.r6.geddc13a-1",
+  "last_modified": 1570974790,
+  "class": "F",
+  "supported": [
+   {
+    "entry": "deepin-manual",
+    "name": "deepin-manual",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "deepin-shortcut-viewer",
+    "name": "deepin-shortcut-viewer",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "zssh",
+    "name": "zssh",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [
+   "deepin-manual"
+  ],
+  "unsupported_count": 0,
+  "selection_sha256": "230b46a179275e8d061381a1b6ee73fbf375ec2ac321500f1a4ffab4ad512c94"
+ },
+ {
+  "rank": 236,
+  "name": "leiningen-full",
+  "version": "2.10.0-1",
+  "last_modified": 1672932558,
+  "class": "N",
+  "supported": [
+   {
+    "entry": "rlwrap",
+    "name": "rlwrap",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [],
+  "unsupported_count": 0,
+  "selection_sha256": "230e6be5857851a9aeaa9fddda88cb1ccf76014a591256f190c148a86dcc4cc0"
+ },
+ {
+  "rank": 237,
+  "name": "polify",
+  "version": "2020.06.03.1-1",
+  "last_modified": 1591208430,
+  "class": "N",
+  "supported": [
+   {
+    "entry": "polybar",
+    "name": "polybar",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [],
+  "unsupported_count": 0,
+  "selection_sha256": "2313c43ca30ddbd3cd7c7958dec6a80ca4b49e3b229ab7847b623d00d8506ea5"
+ },
+ {
+  "rank": 238,
+  "name": "strongdmm",
+  "version": "2.7.4.alpha-1",
+  "last_modified": 1689937985,
+  "class": "N",
+  "supported": [
+   {
+    "entry": "byond",
+    "name": "byond",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [],
+  "unsupported_count": 0,
+  "selection_sha256": "23673dbd1302e3425b9ff87fe6c58e5254e13caba36b62304a1881654572974f"
+ },
+ {
+  "rank": 239,
+  "name": "kakoune.cr-git",
+  "version": "r230.43d4276-1",
+  "last_modified": 1637674700,
+  "class": "N",
+  "supported": [
+   {
+    "entry": "fzf",
+    "name": "fzf",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "bat",
+    "name": "bat",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "fd",
+    "name": "fd",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "ripgrep",
+    "name": "ripgrep",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [],
+  "unsupported_count": 0,
+  "selection_sha256": "238588afe0a4d7bb7cc4e59f4b28fc473ea0bc1c98b084fd409d942ef8fb2e4b"
+ },
+ {
+  "rank": 240,
+  "name": "yacd-git",
+  "version": "0.3.8.r28.ge533e8e-1",
+  "last_modified": 1679728535,
+  "class": "N",
+  "supported": [
+   {
+    "entry": "clash",
+    "name": "clash",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "sing-box",
+    "name": "sing-box",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [],
+  "unsupported_count": 0,
+  "selection_sha256": "239c86c7b21bf22b78c8a197575de3cdcc08fb6b27396dd4d2a10612ebf76354"
+ },
+ {
+  "rank": 241,
+  "name": "python-pyfr-git",
+  "version": "0.1.0.r762.geb0f5d5-1",
+  "last_modified": 1554889403,
+  "class": "F",
+  "supported": [
+   {
+    "entry": "metis>=5.0",
+    "name": "metis",
+    "operator": ">=",
+    "version": "5.0"
+   },
+   {
+    "entry": "scotch>=6.0",
+    "name": "scotch",
+    "operator": ">=",
+    "version": "6.0"
+   },
+   {
+    "entry": "python-pymic",
+    "name": "python-pymic",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "python-pycuda>=2015.1",
+    "name": "python-pycuda",
+    "operator": ">=",
+    "version": "2015.1"
+   },
+   {
+    "entry": "cuda>=4.2",
+    "name": "cuda",
+    "operator": ">=",
+    "version": "4.2"
+   },
+   {
+    "entry": "python-pyopencl",
+    "name": "python-pyopencl",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "clblas",
+    "name": "clblas",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "cblas",
+    "name": "cblas",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "openblas",
+    "name": "openblas",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "cgns>=3.3",
+    "name": "cgns",
+    "operator": ">=",
+    "version": "3.3"
+   }
+  ],
+  "unresolved": [
+   "python-pymic"
+  ],
+  "unsupported_count": 0,
+  "selection_sha256": "23d695e64cc13b86453785633b3e2afcbdc4df505dc69648f5cc2e56c6f9ee5e"
+ },
+ {
+  "rank": 242,
+  "name": "turnstone-bin",
+  "version": "0.92.4-1",
+  "last_modified": 1797079496,
+  "class": "N",
+  "supported": [
+   {
+    "entry": "libappindicator",
+    "name": "libappindicator",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "noto-fonts-cjk",
+    "name": "noto-fonts-cjk",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "org.freedesktop.secrets",
+    "name": "org.freedesktop.secrets",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "xdg-desktop-portal",
+    "name": "xdg-desktop-portal",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [],
+  "unsupported_count": 0,
+  "selection_sha256": "23da4fbc056fabf6ce8e8e5454dd5d145b764a17c506b02a3bca060180eb7ccb"
+ },
+ {
+  "rank": 243,
+  "name": "python-mxboard",
+  "version": "0.1.0-4",
+  "last_modified": 1574000769,
+  "class": "N",
+  "supported": [
+   {
+    "entry": "tensorboard",
+    "name": "tensorboard",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [],
+  "unsupported_count": 0,
+  "selection_sha256": "23e894be632060546ed899dcd9446af3c305c757567342142142bce662ce64c3"
+ },
+ {
+  "rank": 244,
+  "name": "android-x86-64-mariadb",
+  "version": "12.1.2-2",
+  "last_modified": 1769037806,
+  "class": "N",
+  "supported": [
+   {
+    "entry": "android-x86-64-curl",
+    "name": "android-x86-64-curl",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [],
+  "unsupported_count": 0,
+  "selection_sha256": "23fc5b3bd74e9ed186188d5691b96b5eb9075226e26ef580804e8431d53452d6"
+ },
+ {
+  "rank": 245,
+  "name": "clarion-shell-bin",
+  "version": "0.1.0.r6.g99fcd8f-1",
+  "last_modified": 1792228686,
+  "class": "N",
+  "supported": [
+   {
+    "entry": "xdg-desktop-portal-gtk",
+    "name": "xdg-desktop-portal-gtk",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [],
+  "unsupported_count": 0,
+  "selection_sha256": "245b921c33f17aca7c8bc79814955adcba23026ea3c5f2ba2e95ee433170cd5a"
+ },
+ {
+  "rank": 246,
+  "name": "ultra-flat-icons-orange",
+  "version": "1.3.2-1",
+  "last_modified": 1742742607,
+  "class": "N",
+  "supported": [
+   {
+    "entry": "gtk-update-icon-cache",
+    "name": "gtk-update-icon-cache",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [],
+  "unsupported_count": 0,
+  "selection_sha256": "246b38a0a6e1db8b07142413d5c0ba86b5871378c80218076e0f1236f89d20f6"
+ },
+ {
+  "rank": 247,
+  "name": "akkoma-bin",
+  "version": "1:3.13.2-1",
+  "last_modified": 1716411065,
+  "class": "N",
+  "supported": [
+   {
+    "entry": "postgresql",
+    "name": "postgresql",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "imagemagick",
+    "name": "imagemagick",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "ffmpeg",
+    "name": "ffmpeg",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "perl-image-exiftool",
+    "name": "perl-image-exiftool",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [],
+  "unsupported_count": 0,
+  "selection_sha256": "24d5364f453e6b6507ab1af1a6136c7c7e68578eb3cb6756269a3569f3dc870c"
+ },
+ {
+  "rank": 248,
+  "name": "havoc-c2-git",
+  "version": "r619.f163210-1",
+  "last_modified": 1690832898,
+  "class": "N",
+  "supported": [
+   {
+    "entry": "qt5-wayland",
+    "name": "qt5-wayland",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [],
+  "unsupported_count": 0,
+  "selection_sha256": "24ea82cf90e6f57cd8a076ebdd4105c9cb4e9f694c5574dc76d9d9aea4f9d1c9"
+ },
+ {
+  "rank": 249,
+  "name": "clang14",
+  "version": "14.0.6-1",
+  "last_modified": 1739622804,
+  "class": "N",
+  "supported": [
+   {
+    "entry": "openmp",
+    "name": "openmp",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "llvm14",
+    "name": "llvm14",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [],
+  "unsupported_count": 0,
+  "selection_sha256": "24ea96aa76ed942d13a98a8a8bf7710e2cda3e5111d887e940d0413c073941e6"
+ },
+ {
+  "rank": 250,
+  "name": "d20-star-db-astap",
+  "version": "2023.03.18-3",
+  "last_modified": 1686804512,
+  "class": "N",
+  "supported": [
+   {
+    "entry": "astap-bin",
+    "name": "astap-bin",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "astap-bin-qt5",
+    "name": "astap-bin-qt5",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "astap",
+    "name": "astap",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "astap-cli",
+    "name": "astap-cli",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "hnsky-hg",
+    "name": "hnsky-hg",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "hnsky-bin",
+    "name": "hnsky-bin",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [],
+  "unsupported_count": 0,
+  "selection_sha256": "250d80c5c475faeaa2ecf3d796f4800ec3ba0e916840d4add41548cd47ee1d2a"
+ },
+ {
+  "rank": 251,
+  "name": "waynergy-git",
+  "version": "r176.aa06553-1",
+  "last_modified": 1641129778,
+  "class": "N",
+  "supported": [
+   {
+    "entry": "wl-clipboard",
+    "name": "wl-clipboard",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [],
+  "unsupported_count": 0,
+  "selection_sha256": "25745f92ffdf5992053837d86824ae810bf05fd650e56b695ba55b45d3b7de79"
+ },
+ {
+  "rank": 252,
+  "name": "rofi-jack-git",
+  "version": "r37.f47a3b1-2",
+  "last_modified": 1632077536,
+  "class": "N",
+  "supported": [
+   {
+    "entry": "jack2",
+    "name": "jack2",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "jack",
+    "name": "jack",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [],
+  "unsupported_count": 0,
+  "selection_sha256": "260805d2abcb65c042be11a6cea239fbe1e5a535d7e235de0b90eda7d453ed17"
+ },
+ {
+  "rank": 253,
+  "name": "mraa",
+  "version": "2.0.0-1",
+  "last_modified": 1552604183,
+  "class": "N",
+  "supported": [
+   {
+    "entry": "python",
+    "name": "python",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "python2",
+    "name": "python2",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [],
+  "unsupported_count": 0,
+  "selection_sha256": "261264b0badc92f9f23a0264d9f18a41eb3fac177833ee435d11cf63d9b4dd62"
+ },
+ {
+  "rank": 254,
+  "name": "animdl-git",
+  "version": "r366.fd3277f-1",
+  "last_modified": 1787728951,
+  "class": "N",
+  "supported": [
+   {
+    "entry": "mpv",
+    "name": "mpv",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "vlc",
+    "name": "vlc",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "fzf",
+    "name": "fzf",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "python-pypresence",
+    "name": "python-pypresence",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [],
+  "unsupported_count": 0,
+  "selection_sha256": "262394e66bf27841c0fbb622d8c069e65d131c1df97635f53867878214061806"
+ },
+ {
+  "rank": 255,
+  "name": "pulsar-bin",
+  "version": "1.132.1-1",
+  "last_modified": 1780140097,
+  "class": "N",
+  "supported": [
+   {
+    "entry": "ctags",
+    "name": "ctags",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "git",
+    "name": "git",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "hunspell",
+    "name": "hunspell",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [],
+  "unsupported_count": 0,
+  "selection_sha256": "26273c3bdc3619c6198a5e4e1e6170f681cd8f67f5aea14581ab6581a3dd86a2"
+ },
+ {
+  "rank": 256,
+  "name": "gtk-theme-macos-mojave",
+  "version": "v1-2",
+  "last_modified": 1541462056,
+  "class": "N",
+  "supported": [
+   {
+    "entry": "gnome-shell>=3.30",
+    "name": "gnome-shell",
+    "operator": ">=",
+    "version": "3.30"
+   }
+  ],
+  "unresolved": [],
+  "unsupported_count": 0,
+  "selection_sha256": "264d8b8c12e26d9ce073eaeb6de409522b858215698bc1db346c44131e7c40a1"
+ },
+ {
+  "rank": 257,
+  "name": "notion-neg-git",
+  "version": "3612-1",
+  "last_modified": 1469991851,
+  "class": "N",
+  "supported": [
+   {
+    "entry": "libxrandr",
+    "name": "libxrandr",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "compton",
+    "name": "compton",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [],
+  "unsupported_count": 0,
+  "selection_sha256": "265b185afca707deb5093d79d98a2ef6845be529f0ba15752cdf25e7b37e26a4"
+ },
+ {
+  "rank": 258,
+  "name": "python-image",
+  "version": "1.5.33-1",
+  "last_modified": 1603935528,
+  "class": "N",
+  "supported": [
+   {
+    "entry": "ffmpeg",
+    "name": "ffmpeg",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [],
+  "unsupported_count": 0,
+  "selection_sha256": "2676e82480888b060fb183519e9c7e0e198b0de17730e69806d209cb08584e0f"
+ },
+ {
+  "rank": 259,
+  "name": "remarkable-git",
+  "version": "1.87.r44.gf4ac3d4-1",
+  "last_modified": 1574764126,
+  "class": "N",
+  "supported": [
+   {
+    "entry": "python-gtkspellcheck",
+    "name": "python-gtkspellcheck",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [],
+  "unsupported_count": 0,
+  "selection_sha256": "2683d8a1ca10d09919c39efc815786a6a9823464ab50faa202f3c07e4c4be601"
+ },
+ {
+  "rank": 260,
+  "name": "kawaii-player-git",
+  "version": "v5.0.0.1.r2.g1a12d2d-1",
+  "last_modified": 1699238900,
+  "class": "F",
+  "supported": [
+   {
+    "entry": "livestreamer",
+    "name": "livestreamer",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "youtube-dl",
+    "name": "youtube-dl",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "wget",
+    "name": "wget",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "python-opengl-accelerate",
+    "name": "python-opengl-accelerate",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [
+   "livestreamer"
+  ],
+  "unsupported_count": 0,
+  "selection_sha256": "269e3ba6598732dcce6f9ea9e399ac350de799183b8ab8405eee79b651a077aa"
+ },
+ {
+  "rank": 261,
+  "name": "python-nllw",
+  "version": "0.1.6-2",
+  "last_modified": 1780646619,
+  "class": "N",
+  "supported": [
+   {
+    "entry": "python-ctranslate2",
+    "name": "python-ctranslate2",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "python-textual",
+    "name": "python-textual",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "python-bertviz",
+    "name": "python-bertviz",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [],
+  "unsupported_count": 0,
+  "selection_sha256": "26bca7a606b7d46e13ac8f93394d3188840b2c6cb6f41cd19080da1fb5024678"
+ },
+ {
+  "rank": 262,
+  "name": "casacore-git",
+  "version": "r23274.adc7333f9-1",
+  "last_modified": 1696324465,
+  "class": "N",
+  "supported": [
+   {
+    "entry": "sofa",
+    "name": "sofa",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "fftw",
+    "name": "fftw",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "hdf5",
+    "name": "hdf5",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "ncurses",
+    "name": "ncurses",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [],
+  "unsupported_count": 0,
+  "selection_sha256": "26c1717216ed39ba994337131ee7ef934679581c72938f56bf339c75fda622bf"
+ },
+ {
+  "rank": 263,
+  "name": "git-br",
+  "version": "1.1.2-2",
+  "last_modified": 1670599636,
+  "class": "N",
+  "supported": [
+   {
+    "entry": "git",
+    "name": "git",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [],
+  "unsupported_count": 0,
+  "selection_sha256": "26ca412675513ef7c38add9f422b6c9ac4fc08b90748e854566fac426f2d7dec"
+ },
+ {
+  "rank": 264,
+  "name": "cilium-git",
+  "version": "1.14.0.pre.2.r36.gd254723790-1",
+  "last_modified": 1685161182,
+  "class": "N",
+  "supported": [
+   {
+    "entry": "consul",
+    "name": "consul",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "etcd",
+    "name": "etcd",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [],
+  "unsupported_count": 0,
+  "selection_sha256": "272aa6936a63b1a17a81fed540ef8b5a432f9132b731fb0f08ecdddb0270e9ea"
+ },
+ {
+  "rank": 265,
+  "name": "forge-server-1.11.2",
+  "version": "1.11.2_13.20.1.2386-12",
+  "last_modified": 1615112314,
+  "class": "N",
+  "supported": [
+   {
+    "entry": "tar",
+    "name": "tar",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "netcat",
+    "name": "netcat",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [],
+  "unsupported_count": 0,
+  "selection_sha256": "27477713df60aabfba6bd852fdbaafa6baa5631ff2dd1ab776107bea379fe630"
+ },
+ {
+  "rank": 266,
+  "name": "python-slack-bolt",
+  "version": "1.30.0-1",
+  "last_modified": 1784182880,
+  "class": "N",
+  "supported": [
+   {
+    "entry": "python-aiohttp",
+    "name": "python-aiohttp",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "python-websockets",
+    "name": "python-websockets",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "python-flask",
+    "name": "python-flask",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "python-django",
+    "name": "python-django",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "python-fastapi",
+    "name": "python-fastapi",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "python-starlette",
+    "name": "python-starlette",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "python-tornado",
+    "name": "python-tornado",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "python-bottle",
+    "name": "python-bottle",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "python-pyramid",
+    "name": "python-pyramid",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "python-falcon",
+    "name": "python-falcon",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "python-cherrypy",
+    "name": "python-cherrypy",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "python-boto3",
+    "name": "python-boto3",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [],
+  "unsupported_count": 0,
+  "selection_sha256": "27ca36450e3bbb14d0d36b077c909c182637f7d8fcdb1e9566482396a2c7ce09"
+ },
+ {
+  "rank": 267,
+  "name": "mayoi-bin",
+  "version": "0.23.9-1",
+  "last_modified": 1796262178,
+  "class": "N",
+  "supported": [
+   {
+    "entry": "gtk-layer-shell",
+    "name": "gtk-layer-shell",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [],
+  "unsupported_count": 0,
+  "selection_sha256": "27d60fc94c139d4cc00e6c733e80547c17b74c3281082799f9545ededd40211f"
+ },
+ {
+  "rank": 268,
+  "name": "tcconfig-git",
+  "version": "v0.26.0.r10.gb5b24ab-1",
+  "last_modified": 1598552595,
+  "class": "N",
+  "supported": [
+   {
+    "entry": "docker",
+    "name": "docker",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [],
+  "unsupported_count": 0,
+  "selection_sha256": "2852956e12b8e24dd123ce7ec9b55f5882541b269ec1e4bbc85576e4a87f5588"
+ },
+ {
+  "rank": 269,
+  "name": "genn",
+  "version": "2:4.9.0-1",
+  "last_modified": 1702282804,
+  "class": "N",
+  "supported": [
+   {
+    "entry": "python",
+    "name": "python",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "python-numpy",
+    "name": "python-numpy",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "spinecreator",
+    "name": "spinecreator",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [],
+  "unsupported_count": 0,
+  "selection_sha256": "287f22164f40451aa3a0906acb267664d714846d2dded2b7386929c8dfd44422"
+ },
+ {
+  "rank": 270,
+  "name": "drpcli-git",
+  "version": "v4.1.2.r14.g630c3438-1",
+  "last_modified": 1573885502,
+  "class": "N",
+  "supported": [
+   {
+    "entry": "jq",
+    "name": "jq",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "bash-completion",
+    "name": "bash-completion",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [],
+  "unsupported_count": 0,
+  "selection_sha256": "2882dd9be7b169a6fbc207704beed67d4725f4b31f1ab0515c9cb487787204a7"
+ },
+ {
+  "rank": 271,
+  "name": "xtensa-esp32-elf-gcc",
+  "version": "12.2.0-1",
+  "last_modified": 1662229578,
+  "class": "N",
+  "supported": [
+   {
+    "entry": "xtensa-esp32-elf-newlib",
+    "name": "xtensa-esp32-elf-newlib",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [],
+  "unsupported_count": 0,
+  "selection_sha256": "28840e9f348e02a4af86804dd35d7cc8ea79b2bdcb8e6314782b3a8a8792324c"
+ },
+ {
+  "rank": 272,
+  "name": "asus-fan-control",
+  "version": "3.13.0-1",
+  "last_modified": 1679756957,
+  "class": "N",
+  "supported": [
+   {
+    "entry": "acpi_call-lts",
+    "name": "acpi_call-lts",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "acpi_call-dkms",
+    "name": "acpi_call-dkms",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [],
+  "unsupported_count": 0,
+  "selection_sha256": "289861205a4eed6dd67fd3491c303c19af6fc93d9466ca6c1031cedfa0bd51fe"
+ },
+ {
+  "rank": 273,
+  "name": "rtapp",
+  "version": "1.1-1",
+  "last_modified": 1664115956,
+  "class": "F",
+  "supported": [
+   {
+    "entry": "linux-rt",
+    "name": "linux-rt",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "linux-rt-bfq",
+    "name": "linux-rt-bfq",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [
+   "linux-rt-bfq"
+  ],
+  "unsupported_count": 0,
+  "selection_sha256": "28e9c132d15bf9a10106e67cc89c87499b1e07637c1a130f5e76af9cc8728439"
+ },
+ {
+  "rank": 274,
+  "name": "tmpmail",
+  "version": "1.2.3-1",
+  "last_modified": 1651762169,
+  "class": "N",
+  "supported": [
+   {
+    "entry": "w3m",
+    "name": "w3m",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "xclip",
+    "name": "xclip",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [],
+  "unsupported_count": 0,
+  "selection_sha256": "28f6b734d8939ae0dbbbdeb39f904cf58eb1bb1686d8bbbe135fe23fffd1d945"
+ },
+ {
+  "rank": 275,
+  "name": "bloodhound",
+  "version": "4.3.1-2",
+  "last_modified": 1774910145,
+  "class": "N",
+  "supported": [
+   {
+    "entry": "python-bloodhound",
+    "name": "python-bloodhound",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [],
+  "unsupported_count": 0,
+  "selection_sha256": "28fac4337543886ed8ebc150217cc543b706cbad5166ac35dce5a7e5886009ba"
+ },
+ {
+  "rank": 276,
+  "name": "python-python-crontab",
+  "version": "3.4.0-2",
+  "last_modified": 1797448288,
+  "class": "N",
+  "supported": [
+   {
+    "entry": "cronie",
+    "name": "cronie",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "python-cron-descriptor",
+    "name": "python-cron-descriptor",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "python-croniter",
+    "name": "python-croniter",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [],
+  "unsupported_count": 0,
+  "selection_sha256": "2908a39b373245ddaf6e5c0a4ceb0efe42046d75e60036adfa5fd3903e795acb"
+ }
+]

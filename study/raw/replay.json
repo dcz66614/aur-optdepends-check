@@ -1,0 +1,46 @@
+[
+ {
+  "slot": 1,
+  "name": "ttcut",
+  "class": "N",
+  "unresolved": [],
+  "exact": true
+ },
+ {
+  "slot": 2,
+  "name": "pogo",
+  "class": "N",
+  "unresolved": [],
+  "exact": true
+ },
+ {
+  "slot": 3,
+  "name": "akkoma",
+  "class": "N",
+  "unresolved": [],
+  "exact": true
+ },
+ {
+  "slot": 4,
+  "name": "vim-colors-pencil-git",
+  "class": "N",
+  "unresolved": [],
+  "exact": true
+ },
+ {
+  "slot": 5,
+  "name": "next-prayer",
+  "class": "N",
+  "unresolved": [],
+  "exact": true
+ },
+ {
+  "slot": 6,
+  "name": "python-pyfr",
+  "class": "F",
+  "unresolved": [
+   "python-pymic"
+  ],
+  "exact": true
+ }
+]

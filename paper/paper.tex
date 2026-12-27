@@ -1,0 +1,179 @@
+\documentclass[11pt]{article}
+\usepackage[margin=2.5cm]{geometry}
+\usepackage{hyperref}
+\title{Silent Rot in Optional Dependencies:\\
+Orphaned AUR Packages Whose \texttt{optdepends} Resolve Nowhere}
+\author{P146 silent-contract study}
+\date{27 December 2026}
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Optional dependencies are never validated when a package is built
+or installed, so a renamed or deleted optional dependency rots
+silently. We measure this in the Arch User Repository (AUR) for
+orphaned packages (no maintainer), whose advertised optional
+features have nobody left to notice breakage. In a frozen
+2026-12-27 snapshot of AUR metadata plus official
+core/extra/multilib databases, a pilot of 36 orphaned
+\texttt{optdepends} declarants confirmed 3 with at least one
+unresolvable optional-dependency name; the main sample of the
+next 240 declarants confirmed 22/240 (9.2\%, Wilson 95\%
+interval 6.13\%--13.49\% as model-based reordering uncertainty
+over the frozen frame). All 240 main units were conclusive.
+We ship a supplied-snapshot checker, \texttt{aur-optdepends-check}.
+\end{abstract}
+
+\section{Mechanism}
+An AUR package declares \texttt{optdepends} entries such as
+\texttt{'git: VCS support'}. Pacman and makepkg validate required
+dependencies at install time, but optional dependencies are only
+displayed. If the named package is renamed or deleted, nothing
+fails: the declaring package still builds and installs, and the
+optional feature simply becomes uninstallable. For orphaned
+packages there is no maintainer to receive even an anecdotal
+report. The AUR web interface renders unresolved optional
+dependencies in red, so the mechanism is known anecdotally; what
+was missing is a frozen-frame prevalence measurement. Our earlier
+P129 study found required AUR dependencies missing in 0/36 units,
+consistent with install-time validation that optional
+dependencies never receive.
+
+\section{Method}
+We froze one snapshot on 2026-12-27: the AUR extended metadata
+file (131{,}842 records) and the official core, extra and
+multilib repository databases, all hashed (SHA-256) and reused
+for classification and replay. The resolution inventory is AUR
+package names (131{,}842), AUR provides names (49{,}804),
+official names (15{,}846) and official provides names (7{,}440).
+A declarant is an orphaned package (Maintainer null) with at
+least one supported \texttt{optdepends} entry (a package name
+with an optional version constraint and optional description;
+presence of the name is the estimand, constraint satisfiability
+is not assessed). Package names used in our prior AUR studies
+(P129--P132, 384 names) were excluded. Declarants were ordered
+by SHA-256 hash of name and version; the pilot took the first 36
+and the main study the next 240, with no pooling. A unit is
+confirmed (F) if at least one supported optional-dependency name
+is absent from the full inventory, negative (N) if all resolve,
+and unresolved (U) if it cannot be classified. Protocols were
+frozen and hashed before pilot outcomes and before main outcomes
+were inspected; the pilot script computed classes in memory for
+all declarants during selection, but only pilot outcomes were
+printed or persisted, which we disclose. Synthetic controls
+(12 cases) and replay of the first six units from the saved
+snapshot files were required to pass exactly, and every main F
+unit was recounted arm by arm by a second path whose arm sets are
+rebuilt with a separate name regex but whose \texttt{optdepends}
+head parsing reuses the primary parser (\texttt{run.parse\_entry});
+it is therefore not a fully independent parser, which we disclose.
+The r2/r3 audit script (\texttt{audit\_r2.py}) does use its own
+entry parser for the negative-unit recount and universe checks.
+
+\section{Results}
+Pilot: F 3/36, N 33, U 0, conclusive 36/36, bounds
+[3/36, 3/36]; 96 supported optional dependencies, 3 unresolved;
+controls 12/12, replay 6/6, additional pool 1{,}849. The pilot
+passed its gates exactly at the F threshold. Main: F 22/240
+(9.2\%), N 218, U 0, conclusive 240/240, bounds [22/240, 22/240];
+608 supported optional dependencies, 25 unresolved across the
+22 confirmed units; audit recount agreed on 22/22 F units. The
+Wilson interval (6.13\%--13.49\%) expresses model-based
+reordering uncertainty over the frozen frame, not sampling
+error of a census and not AUR-wide prevalence over time.
+Examples include legacy python2 naming
+(\texttt{python2-pygraphviz}), an upstream rename
+(\texttt{gnome-themes-standard}, in two units), and an apparent
+typo (\texttt{clang-miminal-git}). As a descriptive consistency
+check, running the shipped checker in aggregate mode over the
+same snapshot including excluded names counts 182/1{,}936
+orphaned declarants (9.4\%). This reconciles exactly with the
+study frame: of the 384 excluded prior-study names, 51 are
+orphaned declarants in this snapshot (3 F, 48 N), and
+1{,}885 + 51 = 1{,}936, with frame census 179/1{,}885 (9.5\%)
+and excluded subset 3/51. A post-review audit (r2) rechecked
+the resolution universe: none of the 26 distinct unresolved
+pilot/main names is an official group (106 groups), an AUR
+group (876), a loosely parsed provides name (case, epoch, or
+\texttt{.so} forms; 50{,}310 AUR + 7{,}537 official), or a
+PackageBase name, and expanding the universe by any or all of
+these flips zero of the 276 sampled units. The same audit
+recounted every negative unit: all 251 pilot/main N units,
+604 supported entries, each resolving in at least one arm,
+zero failures. No sampled unit contains an unsupported entry.
+PackageBase clustering is negligible: the 240 main units span
+239 distinct PackageBases (only \texttt{beats-oss} repeats, both
+negative) and the 22 F units span 22 distinct PackageBases, for
+a PackageBase-level rate of 22/239 (9.2\%); pilot plus main is
+25/275 distinct PackageBases. Positions 37--276 are hash-order
+positions in the frozen declarant ordering, not ranks in any
+quality or popularity ordering.
+
+\begin{table}[h]
+\centering
+\begin{tabular}{lrrrr}
+Sample & F & N & U & Conclusive\\
+Pilot (positions 1--36) & 3/36 & 33 & 0 & 36/36\\
+Main (positions 37--276) & 22/240 & 218 & 0 & 240/240\\
+Frame census (descriptive) & 179/1{,}885 & 1{,}706 & n/a & n/a\\
+All orphan declarants (descriptive) & 182/1{,}936 & 1{,}754 & n/a & n/a\\
+\end{tabular}
+\caption{Confirmed (F), negative (N) and unresolved (U) counts.
+Main Wilson 95\% interval 6.13\%--13.49\% (model-based reordering
+uncertainty, frozen frame only).}
+\end{table}
+
+\section{Limitations}
+Presence only: version constraints on optional dependencies are
+not assessed, so a resolvable name with an unsatisfiable
+constraint counts as negative. A name available only in an
+unofficial repository counts as unresolved. \texttt{\%REPLACES\%}
+is not treated as a provider. The snapshot is a single day. The
+audit recount is script-assisted and non-blind, and (above) its
+head parser is shared with the primary path. The strict entry
+parser silently drops 603 provides names on this snapshot
+(506 AUR + 97 official: uppercase virtuals, epoch versions,
+\texttt{.so} sonames); expanding the universe to loose provides
+flips 0/276 sampled units here, but on other snapshots strict
+mode can over-report F, so the checker offers
+a loose-provides flag. The estimand is orphaned declarants
+in this frozen snapshot, not all AUR packages and not prevalence
+over time. An unresolved \texttt{optdepends} is not a build,
+install or runtime failure; it means the advertised optional
+feature cannot be installed by that name.
+
+\section{Artifact}
+\texttt{aur-optdepends-check} takes supplied snapshot files
+only (no network), checks a single package or aggregates over
+orphaned declarants, emits JSON, and fails closed on missing or
+corrupt inputs (exit 2; F and N results both exit 0). Eight unit
+tests cover parsing, single-package F/N, aggregate orphan
+filtering, loose-provides mode, and fail-closed behaviour; a
+smoke run on the study snapshot reproduced the pilot F unit
+\texttt{python-pyfr} (unresolved \texttt{python-pymic}).
+Study scripts are \texttt{run.py} (pilot; the 384 excluded
+prior-study names are frozen verbatim in it with a SHA-256, so
+reruns reproduce the 1{,}885 frame on any machine),
+\texttt{main\_run.py} (main), and \texttt{audit\_r2.py}
+(post-review audits); \texttt{scripts/verify.py} checks
+consistency against the study summaries and runs the unit tests.
+
+\begin{thebibliography}{9}
+\bibitem{aurmeta} Arch User Repository, extended package
+metadata (\texttt{packages-meta-ext-v1.json.gz}),
+https://aur.archlinux.org/packages-meta-ext-v1.json.gz,
+snapshot 2026-12-27, SHA-256 424a3050\ldots
+\bibitem{pkgbuild} Arch Linux, PKGBUILD(5) manual page,
+\texttt{optdepends} array semantics,
+https://man.archlinux.org/man/PKGBUILD.5.en, read 2026-12-27.
+\bibitem{pacman} Arch Linux, pacman(8) and alpm-hooks(5):
+optional dependencies are displayed, not validated, at install
+time. https://man.archlinux.org/man/pacman.8.en, read 2026-12-27.
+\bibitem{repos} Arch Linux official repositories core, extra,
+multilib databases, https://geo.mirror.pkgbuild.com/, snapshot
+2026-12-27 (hashes in study summary).
+\bibitem{wilson} E.~B. Wilson, Probable inference, the law of
+succession, and statistical inference, JASA 22 (1927) 209--212.
+\end{thebibliography}
+
+\end{document}

@@ -1,0 +1,1016 @@
+[
+ {
+  "slot": 1,
+  "name": "ttcut",
+  "version": "0.19.6-2",
+  "last_modified": 1642882364,
+  "selection_sha256": "00865793ae2e17a322e41db801807fd43960206a8474a186aa7880ec62e4aa49",
+  "class": "N",
+  "supported": [
+   {
+    "entry": "mjpegtools",
+    "name": "mjpegtools",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "mplayer",
+    "name": "mplayer",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "transcode",
+    "name": "transcode",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [],
+  "unsupported_count": 0
+ },
+ {
+  "slot": 2,
+  "name": "pogo",
+  "version": "1.0.1-1",
+  "last_modified": 1600459516,
+  "selection_sha256": "0091997809485ae3f72f4d77487642555b39dc16db6e6b5d0dd0089bff8c1163",
+  "class": "N",
+  "supported": [
+   {
+    "entry": "libnotify",
+    "name": "libnotify",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "gnome-settings-daemon",
+    "name": "gnome-settings-daemon",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "pulseaudio",
+    "name": "pulseaudio",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "gst-plugins-good",
+    "name": "gst-plugins-good",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "gst-plugins-bad",
+    "name": "gst-plugins-bad",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "gst-plugins-ugly",
+    "name": "gst-plugins-ugly",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "gst-libav",
+    "name": "gst-libav",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [],
+  "unsupported_count": 0
+ },
+ {
+  "slot": 3,
+  "name": "akkoma",
+  "version": "3.19.0-2",
+  "last_modified": 1780751083,
+  "selection_sha256": "011b1e81550c01fac0c4277f5e96949baf089ae7cf2e39a1b017210cb54bc046",
+  "class": "N",
+  "supported": [
+   {
+    "entry": "postgresql",
+    "name": "postgresql",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "imagemagick",
+    "name": "imagemagick",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "ffmpeg",
+    "name": "ffmpeg",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "perl-image-exiftool",
+    "name": "perl-image-exiftool",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [],
+  "unsupported_count": 0
+ },
+ {
+  "slot": 4,
+  "name": "vim-colors-pencil-git",
+  "version": "1.0.r13.gfcbdca1-1",
+  "last_modified": 1624069879,
+  "selection_sha256": "01439bb44e1479b4fec1f166337d309269a254c74a6eacfef4c3cefea0c38a36",
+  "class": "N",
+  "supported": [
+   {
+    "entry": "vim-airline",
+    "name": "vim-airline",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [],
+  "unsupported_count": 0
+ },
+ {
+  "slot": 5,
+  "name": "next-prayer",
+  "version": "v0.3.0.r1.1827f55-1",
+  "last_modified": 1663248778,
+  "selection_sha256": "0155e134c40d90a3275da97f04c3ffff6638be7955638199e4ddc0056a930251",
+  "class": "N",
+  "supported": [
+   {
+    "entry": "libnotify",
+    "name": "libnotify",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [],
+  "unsupported_count": 0
+ },
+ {
+  "slot": 6,
+  "name": "python-pyfr",
+  "version": "1.15.0-1",
+  "last_modified": 1664854238,
+  "selection_sha256": "01669d88e702f6d53408166a2d8c1cc7c8a304dc78439c41ac1add4f3d24fb93",
+  "class": "F",
+  "supported": [
+   {
+    "entry": "metis",
+    "name": "metis",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "scotch",
+    "name": "scotch",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "python-pymic",
+    "name": "python-pymic",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "python-pycuda",
+    "name": "python-pycuda",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "cuda",
+    "name": "cuda",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "python-pyopencl",
+    "name": "python-pyopencl",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "clblas",
+    "name": "clblas",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "cblas",
+    "name": "cblas",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "openblas",
+    "name": "openblas",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "cgns",
+    "name": "cgns",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [
+   "python-pymic"
+  ],
+  "unsupported_count": 0
+ },
+ {
+  "slot": 7,
+  "name": "grub-luks-keyfile-git",
+  "version": "2:2.11-1",
+  "last_modified": 1663437939,
+  "selection_sha256": "0168b3e8e3a51bd500cc50f79487c5603a7cf3f73be59f4c7335dec9c1fc1a92",
+  "class": "N",
+  "supported": [
+   {
+    "entry": "freetype2",
+    "name": "freetype2",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "fuse2",
+    "name": "fuse2",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "dosfstools",
+    "name": "dosfstools",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "efibootmgr",
+    "name": "efibootmgr",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "libisoburn",
+    "name": "libisoburn",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "os-prober",
+    "name": "os-prober",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "mtools",
+    "name": "mtools",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [],
+  "unsupported_count": 0
+ },
+ {
+  "slot": 8,
+  "name": "latex-make",
+  "version": "2.4.0-1",
+  "last_modified": 1781270377,
+  "selection_sha256": "017e4b7c7d1bf1298ea7157ba991b7dee1197cb55965352940252c465ea91a0c",
+  "class": "N",
+  "supported": [
+   {
+    "entry": "inkscape",
+    "name": "inkscape",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "fig2dev",
+    "name": "fig2dev",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "ghostscript",
+    "name": "ghostscript",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [],
+  "unsupported_count": 0
+ },
+ {
+  "slot": 9,
+  "name": "agy-acp-server",
+  "version": "1.4.0-1",
+  "last_modified": 1791997515,
+  "selection_sha256": "018f4e5e052cf485ca608810cefa33de9c4c2e619b72739cab6a4349a9ced1d8",
+  "class": "N",
+  "supported": [
+   {
+    "entry": "antigravity-cli",
+    "name": "antigravity-cli",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "antigravity",
+    "name": "antigravity",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [],
+  "unsupported_count": 0
+ },
+ {
+  "slot": 10,
+  "name": "kea-git",
+  "version": "r1-1",
+  "last_modified": 1475341241,
+  "selection_sha256": "019f313036a947d03b1f9e2ba525b6c4e3b7e682fffeade8248ed0ea4551b15d",
+  "class": "N",
+  "supported": [
+   {
+    "entry": "mariadb",
+    "name": "mariadb",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "postgresql",
+    "name": "postgresql",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [],
+  "unsupported_count": 0
+ },
+ {
+  "slot": 11,
+  "name": "okteto-bin",
+  "version": "3.8.0-1",
+  "last_modified": 1749638539,
+  "selection_sha256": "01befc499a54477adb120d358aca25de69bf2e31146ea68d24a58e094bc55ac7",
+  "class": "N",
+  "supported": [
+   {
+    "entry": "kubectl",
+    "name": "kubectl",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [],
+  "unsupported_count": 0
+ },
+ {
+  "slot": 12,
+  "name": "cmp-buffer",
+  "version": "5dde543-2",
+  "last_modified": 1634172729,
+  "selection_sha256": "01f82a11be33c13ef0865ce963b8a5d2acda352659ccdf2c0c4d579232728451",
+  "class": "N",
+  "supported": [
+   {
+    "entry": "neovim-plug",
+    "name": "neovim-plug",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [],
+  "unsupported_count": 0
+ },
+ {
+  "slot": 13,
+  "name": "bitwarden-chromium",
+  "version": "2025.8.2-1",
+  "last_modified": 1756570617,
+  "selection_sha256": "020b2e72e53661a67dc17cabb8d29f8d1f7639d24509665ab92c77e97ba1d604",
+  "class": "N",
+  "supported": [
+   {
+    "entry": "chromium",
+    "name": "chromium",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "google-chrome",
+    "name": "google-chrome",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [],
+  "unsupported_count": 0
+ },
+ {
+  "slot": 14,
+  "name": "gdk-pixbuf2-git",
+  "version": "2.44.2.r1.gbeb152174-1",
+  "last_modified": 1758698420,
+  "selection_sha256": "02176895df20073b7e75ba344705636d8234e6d23ba0dfdb8ac3ffdeaf9ea891",
+  "class": "N",
+  "supported": [
+   {
+    "entry": "libheif",
+    "name": "libheif",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "libopenraw",
+    "name": "libopenraw",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "libwmf",
+    "name": "libwmf",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [],
+  "unsupported_count": 0
+ },
+ {
+  "slot": 15,
+  "name": "budgie-clipboard-applet",
+  "version": "1.1.0-3",
+  "last_modified": 1660924518,
+  "selection_sha256": "026ca78bc8256b71018f1afc9cbe94e03633f8f6f8579bf53468c24ad4543181",
+  "class": "N",
+  "supported": [
+   {
+    "entry": "xdotool",
+    "name": "xdotool",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [],
+  "unsupported_count": 0
+ },
+ {
+  "slot": 16,
+  "name": "glrpt-git",
+  "version": "r51.d29f449-1",
+  "last_modified": 1642702526,
+  "selection_sha256": "0283e5abfe33e8c73969666ae282456ddafaaa698dea4cbe7cd7990b0df46bee",
+  "class": "N",
+  "supported": [
+   {
+    "entry": "soapyrtlsdr",
+    "name": "soapyrtlsdr",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "soapyairspy",
+    "name": "soapyairspy",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [],
+  "unsupported_count": 0
+ },
+ {
+  "slot": 17,
+  "name": "android-riscv64-ladspa",
+  "version": "1.17-2",
+  "last_modified": 1742125401,
+  "selection_sha256": "028d4b770bd51bccc3985eee50322cd0313cec782f73fee3de227752536ec1b7",
+  "class": "N",
+  "supported": [
+   {
+    "entry": "android-riscv64-libsndfile",
+    "name": "android-riscv64-libsndfile",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [],
+  "unsupported_count": 0
+ },
+ {
+  "slot": 18,
+  "name": "python-gluonnlp",
+  "version": "0.5.0-1",
+  "last_modified": 1552380196,
+  "selection_sha256": "029dad99276c4888904e3d699797f8e90a044175576cf7748d5491087f361c62",
+  "class": "N",
+  "supported": [
+   {
+    "entry": "python-jieba",
+    "name": "python-jieba",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "python-nltk",
+    "name": "python-nltk",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [],
+  "unsupported_count": 0
+ },
+ {
+  "slot": 19,
+  "name": "usbutils-git",
+  "version": "013-1",
+  "last_modified": 1610395871,
+  "selection_sha256": "02c1df0f60464e2c16175b1514a65a456418785be26da2ebfd436d4800a905c3",
+  "class": "N",
+  "supported": [
+   {
+    "entry": "python",
+    "name": "python",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "coreutils",
+    "name": "coreutils",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [],
+  "unsupported_count": 0
+ },
+ {
+  "slot": 20,
+  "name": "libmir-git",
+  "version": "v0.16.0.alpha4.2.gc361dfb-1",
+  "last_modified": 1470407574,
+  "selection_sha256": "02dcbd34fe042c5a2dc0e2b306f627e53bf39babab6b04fa306ebe5d7fbd2452",
+  "class": "N",
+  "supported": [
+   {
+    "entry": "ldc",
+    "name": "ldc",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [],
+  "unsupported_count": 0
+ },
+ {
+  "slot": 21,
+  "name": "python-writer-sdk",
+  "version": "2.3.2-1",
+  "last_modified": 1759542138,
+  "selection_sha256": "032d3790a1724afec2394c2d72a3934a2bdd9cd1e26f0d16e3145e700e91e4bc",
+  "class": "N",
+  "supported": [
+   {
+    "entry": "python-pytorch-cuda",
+    "name": "python-pytorch-cuda",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "cuda",
+    "name": "cuda",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [],
+  "unsupported_count": 0
+ },
+ {
+  "slot": 22,
+  "name": "neovim-noice-git",
+  "version": "1.8.0.r1.g20f47dc-1",
+  "last_modified": 1674854692,
+  "selection_sha256": "038f09e77420bb938296fcc840ab931a3b81a74cbd49ff6a964311b14d0a4c8b",
+  "class": "F",
+  "supported": [
+   {
+    "entry": "neovim-notify",
+    "name": "neovim-notify",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "neovim-tree-sitter",
+    "name": "neovim-tree-sitter",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "tree-sitter-viml",
+    "name": "tree-sitter-viml",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "tree-sitter-regex",
+    "name": "tree-sitter-regex",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "tree-sitter-lua",
+    "name": "tree-sitter-lua",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "tree-sitter-bash",
+    "name": "tree-sitter-bash",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "tree-sitter-markdown",
+    "name": "tree-sitter-markdown",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "tree-sitter-markdown-inline",
+    "name": "tree-sitter-markdown-inline",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [
+   "tree-sitter-markdown-inline"
+  ],
+  "unsupported_count": 0
+ },
+ {
+  "slot": 23,
+  "name": "ruby-unf_ext",
+  "version": "0.0.8.1-1",
+  "last_modified": 1649150016,
+  "selection_sha256": "039b2302bc7b0c408621b0801c805c805eb017b484675fcab45c9539a406d134",
+  "class": "N",
+  "supported": [
+   {
+    "entry": "ruby-bundler",
+    "name": "ruby-bundler",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "ruby-rake",
+    "name": "ruby-rake",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "ruby-rdoc",
+    "name": "ruby-rdoc",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "ruby-test-unit",
+    "name": "ruby-test-unit",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [],
+  "unsupported_count": 0
+ },
+ {
+  "slot": 24,
+  "name": "tuxync",
+  "version": "1.0.0-1",
+  "last_modified": 1797539111,
+  "selection_sha256": "03f31eedd4bf0e25901389e55e6a7f49989e02486ca8085884d2b6bca6c593f6",
+  "class": "N",
+  "supported": [
+   {
+    "entry": "xdg-desktop-portal",
+    "name": "xdg-desktop-portal",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "polkit",
+    "name": "polkit",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "ufw",
+    "name": "ufw",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [],
+  "unsupported_count": 0
+ },
+ {
+  "slot": 25,
+  "name": "python-cx-freeze",
+  "version": "8.4.1-1",
+  "last_modified": 1758493544,
+  "selection_sha256": "04062fd68b7fee57d5080d60cdfd17ef7d48c06fa5f1dd1babc27f73c8c91654",
+  "class": "N",
+  "supported": [
+   {
+    "entry": "perl-alien-build",
+    "name": "perl-alien-build",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "rpm-tools",
+    "name": "rpm-tools",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [],
+  "unsupported_count": 0
+ },
+ {
+  "slot": 26,
+  "name": "vim-cmake4vim-git",
+  "version": "r109.b48f1b4-1",
+  "last_modified": 1618598413,
+  "selection_sha256": "0413e1969b405eb0dfd471b4cc275d0fc8cd5c776c9a7cd1d1eaab8b32c13bb6",
+  "class": "N",
+  "supported": [
+   {
+    "entry": "vim-dispatch",
+    "name": "vim-dispatch",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "vim-fzf",
+    "name": "vim-fzf",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "vim-ctrlp",
+    "name": "vim-ctrlp",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [],
+  "unsupported_count": 0
+ },
+ {
+  "slot": 27,
+  "name": "python-blue-loader",
+  "version": "0.1.54-3",
+  "last_modified": 1735664700,
+  "selection_sha256": "043b054b0713ba58aea22132637aab13ae287bda1bc582ec1e370ef30940abd9",
+  "class": "N",
+  "supported": [
+   {
+    "entry": "python-pyscard",
+    "name": "python-pyscard",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [],
+  "unsupported_count": 0
+ },
+ {
+  "slot": 28,
+  "name": "i3cat-git",
+  "version": "r33.be2ba5d-1",
+  "last_modified": 1436299927,
+  "selection_sha256": "0492e146000398e9cfdb6650ccc85bcca9303361738a825273983d2d55ae11f4",
+  "class": "N",
+  "supported": [
+   {
+    "entry": "i3-wm",
+    "name": "i3-wm",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [],
+  "unsupported_count": 0
+ },
+ {
+  "slot": 29,
+  "name": "fooyin-bin",
+  "version": "0.10.7-1",
+  "last_modified": 1791298262,
+  "selection_sha256": "04aa57bcc2a0491430ed33da3ad2aaa6def87e5d30e33c3a28dd4e630134d7ef",
+  "class": "N",
+  "supported": [
+   {
+    "entry": "sdl2",
+    "name": "sdl2",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "libpipewire",
+    "name": "libpipewire",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "libsndfile",
+    "name": "libsndfile",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "libebur128",
+    "name": "libebur128",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [],
+  "unsupported_count": 0
+ },
+ {
+  "slot": 30,
+  "name": "neovim-zenbones-git",
+  "version": "0.11.r12.g2a1191d-1",
+  "last_modified": 1633580670,
+  "selection_sha256": "05025cbb6bd7ea48b037e0b42be43bf62e2b661bfccea768dbb62ade76a22063",
+  "class": "N",
+  "supported": [
+   {
+    "entry": "neovim-lush",
+    "name": "neovim-lush",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [],
+  "unsupported_count": 0
+ },
+ {
+  "slot": 31,
+  "name": "android-x86-64-prrte",
+  "version": "3.0.11-1",
+  "last_modified": 1751830405,
+  "selection_sha256": "051bd9794efd7f973a24ce628dee45e824ffd68295a73fa60ba3246c424cbde2",
+  "class": "F",
+  "supported": [
+   {
+    "entry": "android-x86-64-openssh",
+    "name": "android-x86-64-openssh",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [
+   "android-x86-64-openssh"
+  ],
+  "unsupported_count": 0
+ },
+ {
+  "slot": 32,
+  "name": "ibm-bob-bin",
+  "version": "1.126.0.bob2.2.1-1",
+  "last_modified": 1790946385,
+  "selection_sha256": "054d3de9cbf2f415e05088ba8600616e88a5247893e015e7eadda4ff8a5b0325",
+  "class": "N",
+  "supported": [
+   {
+    "entry": "org.freedesktop.secrets",
+    "name": "org.freedesktop.secrets",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [],
+  "unsupported_count": 0
+ },
+ {
+  "slot": 33,
+  "name": "brpaste",
+  "version": "2.1.0-1",
+  "last_modified": 1629530624,
+  "selection_sha256": "055b39415be1e3040ec51eeb55e5ee52cfb8433063d33bb515997f46c671d9ca",
+  "class": "N",
+  "supported": [
+   {
+    "entry": "redis",
+    "name": "redis",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [],
+  "unsupported_count": 0
+ },
+ {
+  "slot": 34,
+  "name": "noisetorch-git",
+  "version": "0.12.2.r15.g3b04af2-1",
+  "last_modified": 1691348159,
+  "selection_sha256": "0562967de0b87ef08d4caa8202844ed2107495e5b79e323085f8eda1b24923c9",
+  "class": "N",
+  "supported": [
+   {
+    "entry": "pulseaudio",
+    "name": "pulseaudio",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "pipewire>=0.3.28",
+    "name": "pipewire",
+    "operator": ">=",
+    "version": "0.3.28"
+   }
+  ],
+  "unresolved": [],
+  "unsupported_count": 0
+ },
+ {
+  "slot": 35,
+  "name": "zoids-re-saga-bin",
+  "version": "0.8.0-1",
+  "last_modified": 1792163455,
+  "selection_sha256": "05657ce3e48f88d336353f031e972ee6d5573380b4857ca89cff9439de3c920b",
+  "class": "N",
+  "supported": [
+   {
+    "entry": "libdecor",
+    "name": "libdecor",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "pipewire",
+    "name": "pipewire",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "gtk3",
+    "name": "gtk3",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "vulkan-icd-loader",
+    "name": "vulkan-icd-loader",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [],
+  "unsupported_count": 0
+ },
+ {
+  "slot": 36,
+  "name": "jtaghal-git",
+  "version": "r42.c76f8fe-1",
+  "last_modified": 1592320233,
+  "selection_sha256": "05b71dae3f0cf598c54a5f9523e094519f9b5821e1ecd24c4829c3993883c27e",
+  "class": "N",
+  "supported": [
+   {
+    "entry": "libusb",
+    "name": "libusb",
+    "operator": null,
+    "version": null
+   },
+   {
+    "entry": "libftd2xx",
+    "name": "libftd2xx",
+    "operator": null,
+    "version": null
+   }
+  ],
+  "unresolved": [],
+  "unsupported_count": 0
+ }
+]
